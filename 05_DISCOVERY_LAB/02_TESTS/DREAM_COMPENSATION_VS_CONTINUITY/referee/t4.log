@@ -1,0 +1,16 @@
+pi sweep, N=3000, rho_w=.6 (aggregate coef (1-2pi)*beta)
+pi=0.1: COMP=0.000 CONT=1.000 ND=0.000
+pi=0.3: COMP=0.000 CONT=0.982 ND=0.018
+pi=0.45: COMP=0.002 CONT=0.167 ND=0.831
+pi=0.5: COMP=0.024 CONT=0.028 ND=0.948
+pi=0.55: COMP=0.131 CONT=0.001 ND=0.867
+pi=0.7: COMP=0.934 CONT=0.000 ND=0.066
+power of variance-heterogeneity (BP-type) test; MIX vs CONT, rho_w=1
+N=500: MIX power=0.182  CONT size=0.018
+N=3000: MIX power=0.712  CONT size=0.040
+N=10000: MIX power=1.000  CONT size=0.010
+unequal magnitude MIX, N=3000 rho_w=.6, pi=.3
+beta_comp=-0.3: aggregate=+0.120  COMP=0.000 CONT=0.976 ND=0.024
+beta_comp=-0.45: aggregate=+0.075  COMP=0.000 CONT=0.692 ND=0.308
+beta_comp=-0.6: aggregate=+0.030  COMP=0.003 CONT=0.169 ND=0.828
+beta_comp=-0.9: aggregate=-0.060  COMP=0.333 CONT=0.000 ND=0.667

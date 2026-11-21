@@ -1,0 +1,49 @@
+== A. size under CONT/NULL as beta varies (structural zero?)
+CONT beta=0.0                                              COMP=0.032 CONT=0.021 ND=0.947 globneg=0.028
+CONT beta=0.02                                             COMP=0.013 CONT=0.056 ND=0.932 globneg=0.012
+CONT beta=0.05                                             COMP=0.007 CONT=0.108 ND=0.884 globneg=0.003
+CONT beta=0.1                                              COMP=0.000 CONT=0.298 ND=0.702 globneg=0.001
+CONT beta=0.3                                              COMP=0.000 CONT=0.986 ND=0.015 globneg=0.000
+== B. correlated noise between w measurement error and dream residual (NULL / CONT beta=.3)
+NULL  noise_corr=0.2 (w noise anti-corr with e)            COMP=0.528 CONT=0.000 ND=0.472 globneg=0.644
+CONT  noise_corr=0.2                                       COMP=0.000 CONT=0.475 ND=0.525 globneg=0.000
+NULL  noise_corr=-0.2 (positively corr)                    COMP=0.000 CONT=0.651 ND=0.349 globneg=0.000
+NULL  noise_corr=0.5 (w noise anti-corr with e)            COMP=0.999 CONT=0.000 ND=0.001 globneg=1.000
+CONT  noise_corr=0.5                                       COMP=0.258 CONT=0.000 ND=0.742 globneg=0.312
+NULL  noise_corr=-0.5 (positively corr)                    COMP=0.000 CONT=1.000 ND=0.000 globneg=0.000
+== C. annotator bias correlated with waking score (D_obs += g*w)
+CONT beta=.3 bias g=-0.3                                   COMP=0.666 CONT=0.000 ND=0.334 globneg=0.803
+NULL bias g=-0.3                                           COMP=1.000 CONT=0.000 ND=0.000 globneg=1.000
+CONT beta=.3 bias g=-0.15                                  COMP=0.005 CONT=0.100 ND=0.895 globneg=0.004
+NULL bias g=-0.15                                          COMP=0.874 CONT=0.000 ND=0.127 globneg=0.945
+CONT beta=.3 bias g=0.15                                   COMP=0.000 CONT=1.000 ND=0.000 globneg=0.000
+NULL bias g=0.15                                           COMP=0.000 CONT=0.944 ND=0.057 globneg=0.000
+CONT beta=.3 bias g=0.3                                    COMP=0.000 CONT=1.000 ND=0.000 globneg=0.000
+NULL bias g=0.3                                            COMP=0.000 CONT=1.000 ND=0.000 globneg=0.000
+COMPG beta=.3 bias g=0.15 (masks comp)                     COMP=0.087 CONT=0.003 ND=0.910 globneg=0.107
+COMPG beta=.3 bias g=0.3 (masks comp)                      COMP=0.000 CONT=0.805 ND=0.195 globneg=0.000
+== D. non-linearity / skew: D = quad*(A^2-1)+..., A skewed gamma, no true linear effect
+NULL-ish skewed A quad=-0.3                                COMP=0.891 CONT=0.000 ND=0.108 globneg=0.985
+NULL-ish normal A quad=-0.3                                COMP=0.021 CONT=0.048 ND=0.931 globneg=0.035
+NULL-ish skewed A quad=-0.15                               COMP=0.474 CONT=0.000 ND=0.525 globneg=0.770
+NULL-ish normal A quad=-0.15                               COMP=0.028 CONT=0.030 ND=0.942 globneg=0.034
+NULL-ish skewed A quad=0.15                                COMP=0.000 CONT=0.781 ND=0.218 globneg=0.000
+NULL-ish normal A quad=0.15                                COMP=0.022 CONT=0.029 ND=0.949 globneg=0.023
+NULL-ish skewed A quad=0.3                                 COMP=0.000 CONT=0.987 ND=0.013 globneg=0.000
+NULL-ish normal A quad=0.3                                 COMP=0.029 CONT=0.037 ND=0.934 globneg=0.035
+== E. tau mismatch: generator COMPT with tau_gen, test tau=1
+COMPT tau_gen=1.0, N=500 rho=1                             COMP=0.995 CONT=0.000 ND=0.005 globneg=0.907
+COMPT tau_gen=1.0, N=1000 rho=.6                           COMP=0.902 CONT=0.000 ND=0.098 globneg=0.939
+COMPT tau_gen=1.5, N=500 rho=1                             COMP=0.054 CONT=0.025 ND=0.921 globneg=0.048
+COMPT tau_gen=1.5, N=1000 rho=.6                           COMP=0.056 CONT=0.014 ND=0.930 globneg=0.052
+COMPT tau_gen=2.0, N=500 rho=1                             COMP=0.000 CONT=0.717 ND=0.283 globneg=0.000
+COMPT tau_gen=2.0, N=1000 rho=.6                           COMP=0.000 CONT=0.805 ND=0.195 globneg=0.000
+COMPT tau_gen=2.5, N=500 rho=1                             COMP=0.000 CONT=0.990 ND=0.010 globneg=0.000
+COMPT tau_gen=2.5, N=1000 rho=.6                           COMP=0.000 CONT=0.998 ND=0.002 globneg=0.000
+== F. global-vs-tail: power of simple global negative-slope test vs tail sign under COMPT
+COMPT N=500 rho=0.6                                        COMP=0.588 CONT=0.000 ND=0.412 globneg=0.688
+COMPT N=500 rho=0.8                                        COMP=0.827 CONT=0.000 ND=0.173 globneg=0.824
+COMPT N=1000 rho=0.6                                       COMP=0.896 CONT=0.000 ND=0.104 globneg=0.940
+== G. heavy-tailed A (t3) skip. Annotator reliability lower rho_D=0.4, NULL / CONT
+NULL rho_D=.4                                              COMP=0.022 CONT=0.017 ND=0.961 globneg=0.019
+CONT rho_D=.4                                              COMP=0.000 CONT=0.874 ND=0.126 globneg=0.000

@@ -1,0 +1,20 @@
+E|w| | |w|>1 analytic = 1.525135276160981
+r=0: MC -1.5238  analytic -1.5251
+r=0.1: MC -1.3732  analytic -1.3726
+r=0.24: MC -1.1595  analytic -1.1591
+r=0.5: MC -0.7627  analytic -0.7626
+r=0.9: MC -0.1525  analytic -0.1525
+r=0.99: MC -0.0153  analytic -0.0153
+COMPT rho=1,no annot noise: r=-0.174  MC E[s(D-w)|tail]=-1.966 ; (r-1)Ew=-1.791 (formula not applicable, nonlinear)
+
+DIFFERENCE-TEST VARIANTS (reps=3000,N=500,rho_w=0.6 / 1.0). cols: naive, resid-global, core-extrapolation, sign
+rho=1.0 CONT  naive=1.000 naive_indepsel=1.000 resid_global=0.000 core_extrap=0.180 sign=0.000
+rho=1.0 NULL  naive=1.000 naive_indepsel=1.000 resid_global=0.000 core_extrap=0.194 sign=0.025
+rho=1.0 COMPT naive=1.000 naive_indepsel=1.000 resid_global=0.289 core_extrap=0.999 sign=0.988
+rho=1.0 COMPG naive=1.000 naive_indepsel=1.000 resid_global=0.000 core_extrap=0.184 sign=0.995
+rho=1.0 MIX   naive=1.000 naive_indepsel=1.000 resid_global=0.000 core_extrap=0.176 sign=0.000
+rho=0.6 CONT  naive=1.000 naive_indepsel=1.000 resid_global=0.000 core_extrap=0.187 sign=0.000
+rho=0.6 NULL  naive=1.000 naive_indepsel=1.000 resid_global=0.000 core_extrap=0.178 sign=0.026
+rho=0.6 COMPT naive=1.000 naive_indepsel=1.000 resid_global=0.000 core_extrap=0.461 sign=0.624
+rho=0.6 COMPG naive=1.000 naive_indepsel=1.000 resid_global=0.000 core_extrap=0.162 sign=0.953
+rho=0.6 MIX   naive=1.000 naive_indepsel=1.000 resid_global=0.000 core_extrap=0.175 sign=0.001

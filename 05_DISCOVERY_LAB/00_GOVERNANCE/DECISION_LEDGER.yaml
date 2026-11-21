@@ -10221,3 +10221,35 @@ decisions:
       Nenhuma alegacao sobre Jung, arquetipos ou Tamesis; resultado
       sintetico nao e evidencia empirica; nenhuma alegacao sobre
       problemas do Milenio. DISC-DEC-153 e 157 mantidos.
+
+  - id: DISC-DEC-159
+    date: 2026-11-21
+    decision: >
+      Integra a frente de DISC-DEC-158 (compensacao x continuidade,
+      somente sintetica) apos referee hostil independente. Reproducao
+      independente OK, sem erro de codigo; caem interpretacao e
+      generalizacao. Correcoes no ATTEMPT.md: (1) o teste de sinal so
+      controla falso positivo sob ruido independente, sem vies de
+      anotador e atitude simetrica -- vies de anotador correlacionado
+      com a vigilia, ruido de vigilia correlacionado com o residuo do
+      sonho e assimetria geram falsa COMP (ate 0,87-0,999) ou falsa
+      CONT; o criterio de refutacao de DISC-DEC-158 so sobrevive na
+      leitura estreita; (2) o poder de COMPT vem da inclinacao global
+      do gerador e o teste nao distingue COMPT de COMPG (teste
+      especifico de cauda: poder 0,06 com rho_w=0,6); (3) "N~500 e o
+      minimo para poder <0,8" estava errado (0,67 em N=500; ~0,88 em
+      N=1000). Notas: a Conclusao 1 e a falacia de Galton conhecida
+      (licao didatica, nao achado); MIX=>CONT vale so para o efeito
+      medio. Resultado: NADA de novo sobre Jung foi descoberto; o
+      estudo mostra que testes de compensacao sao frageis a vies de
+      anotador (relevante para uso de LLM como anotador) e a desenho
+      transversal. Nenhum dado real; os buracos 2 e 3 exigem coleta
+      com participantes e nao foram atacados. Nenhuma onda adicional
+      autorizada; proximo passo depende de decisao humana (existencia
+      de dataset pareado, ou desenho longitudinal com coleta).
+    scope: >
+      Pasta 05_DISCOVERY_LAB/02_TESTS/DREAM_COMPENSATION_VS_CONTINUITY/,
+      DECISION_LEDGER.yaml, DISCOVERY_LAB_STATE.md, README.md.
+    untouched_safeguards: >
+      Nenhuma alegacao sobre Jung, arquetipos ou Tamesis; resultado
+      sintetico nao e evidencia empirica; DISC-DEC-153 e 157 mantidos.
