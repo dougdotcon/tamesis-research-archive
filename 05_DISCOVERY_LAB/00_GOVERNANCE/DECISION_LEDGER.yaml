@@ -10184,3 +10184,40 @@ decisions:
     untouched_safeguards: >
       Nenhuma reivindicacao de Problema do Milenio nem de confirmacao
       de Tamesis. Holdout selado intocado.
+
+  - id: DISC-DEC-158
+    date: 2026-11-21
+    decision: >
+      Por instrucao humana explicita do autor (2026-11-21), abre uma
+      frente EXPLORATORIA FORA do corpo teorico Tamesis, de psicologia
+      empirica: compensacao (Jung) x continuidade nos sonhos (buraco 1
+      do roteiro do autor). Declaracao de escopo honesta: a matematica
+      do arquivo (U(1/2), C(gamma)) NAO se aplica a Jung; so a
+      metodologia se transfere (pre-registro, poder por simulacao,
+      referee hostil, nao fabricar). Verificacao de premissa: busca na
+      web NAO confirmou dataset aberto pareado sonho+vigilia (existem
+      desenhos de estudo: Blagrove 2011, Wang 2020, Vallat 2017, e a
+      tese de Hotson 2000 sobre compensatorio x paralelo; acesso
+      publico aos dados nao verificado). Logo NENHUM teste empirico e
+      possivel nesta etapa e nenhum dado real sera usado. Esta etapa e
+      SOMENTE simulacao sintetica + rascunho de operacionalizacao:
+      pergunta da frente: um teste que olha o SINAL da media condicional
+      s*D nas caudas de w (s=sign(w)) distingue compensacao de
+      continuidade, e o teste ingenuo por diferenca (D - w) produz
+      falsa compensacao por regressao a media? Hipotese a refutar: "o
+      teste por sinal controla o falso positivo sob continuidade pura
+      e e capaz de emitir cada veredito". Criterio de refutacao: falso
+      positivo de COMP > 10% sob continuidade com w ruidoso, ou
+      veredito inalcancavel sob algum modelo gerador. Bloco de seeds:
+      20260956000-20260956999. Sem dado real, sem anotador LLM nesta
+      etapa; aviso de contaminacao (LLMs treinados em Jung) registrado
+      para qualquer etapa futura: LLM so como anotador com protocolo
+      fixo e concordancia com humanos.
+    scope: >
+      Arquivos novos em 05_DISCOVERY_LAB/02_TESTS/
+      DREAM_COMPENSATION_VS_CONTINUITY/. Nenhum resultado anterior
+      alterado. Verificacao: spot-check da sessao + referee hostil.
+    untouched_safeguards: >
+      Nenhuma alegacao sobre Jung, arquetipos ou Tamesis; resultado
+      sintetico nao e evidencia empirica; nenhuma alegacao sobre
+      problemas do Milenio. DISC-DEC-153 e 157 mantidos.
