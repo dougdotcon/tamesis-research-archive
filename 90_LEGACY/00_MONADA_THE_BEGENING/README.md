@@ -14,6 +14,8 @@ Esta secao documenta o conceito da **Monada** na Teoria Tamesis — a unidade fu
 
 ## Documentos
 
+**[Experiência interativa da Mônada](../../monad/index.html)** — modelo tridimensional, Gênesis e Ouroboros, gráficos ajustáveis e acervo visual. Classificação: especulativo/ilustrativo.
+
 ![Docs](https://img.shields.io/badge/DOCUMENTOS-9_ARQUIVOS-blue)
 
 | # | Documento | Conteudo |
