@@ -20,6 +20,26 @@ Since 2026, the archive has also run a **continuous adjudication laboratory** (`
 
 <p align="center"><img src="05_DISCOVERY_LAB/assets/governance_velocity.svg" alt="Cumulative count of governance decisions logged in DECISION_LEDGER.yaml over time, showing continuous laboratory activity" width="600"></p>
 
+
+## Monad visual atlas — Genesis and Ouroboros (philosophical legacy)
+
+**Classification: speculative / illustrative, no independent physical evidence.** This atlas revisits the historical Monad iconography through vector diagrams. The Genesis interpretation is philosophical, not a Discovery Lab result.
+
+<p align="center"><img src="90_LEGACY/00_MONADA_THE_BEGENING/media/atlas_v2/01_monad_anatomy.svg" alt="Conceptual Monad reconstruction with five layers: core, quantum regime, TRI boundary, relativity and cognitive interface" width="900"></p>
+
+<p align="center"><img src="90_LEGACY/00_MONADA_THE_BEGENING/media/atlas_v2/02_genesis_ouroboros.svg" alt="Symbolic Genesis cycle: equilibrium, perturbation, fruit, fall, awareness, noosphere and recursion" width="900"></p>
+
+<p align="center"><img src="90_LEGACY/00_MONADA_THE_BEGENING/media/atlas_v2/03_recursion_and_spectrum.svg" alt="Mathematical toy examples: logistic map and exact spectral gaps of path and cycle graphs" width="900"></p>
+
+The plots show explicit mathematical examples: the logistic map with initial state 0.21 and parameters 2.9 and 3.8; and exact Laplacian spectral gaps of path and cycle graphs. They are not cosmological measurements or measures of consciousness.
+
+**Original artwork:** [complete archive](90_LEGACY/00_MONADA_THE_BEGENING/README.md) · [armillary sphere](90_LEGACY/00_MONADA_THE_BEGENING/media/img/01_monada_completa_astrolabio.jpg) · [labyrinthine vortex](90_LEGACY/00_MONADA_THE_BEGENING/media/img/09_monada_ideia_conceitual.jpg) · [duality](90_LEGACY/00_MONADA_THE_BEGENING/media/img/07_entrelacamento_monadas.jpg) · [Homo Tamesis](90_LEGACY/00_MONADA_THE_BEGENING/media/img/08_homo_tamesis_consciencia.jpg).
+
+**Historical animations:** [core](90_LEGACY/00_MONADA_THE_BEGENING/media/video/01_monada_nucleo_animacao.mp4) · [slow rotation](90_LEGACY/00_MONADA_THE_BEGENING/media/video/02_monada_rotacao_lenta.mp4) · [cinematic v2](90_LEGACY/00_MONADA_THE_BEGENING/media/video/03_monada_v2_cinematico.mp4). Catalogued videos; not independently re-reviewed in this update.
+
+**Full synthesis (Portuguese):** [The Monad as God — Genesis, Fall, Ouroboros and the Self-awareness of the Universe](90_LEGACY/00_MONADA_THE_BEGENING/docs/09_monada_deus_genesis_ouroboros.md). [Atlas methods and limitations](90_LEGACY/00_MONADA_THE_BEGENING/media/atlas_v2/README.md).
+
+
 ## Roadmap: from research archive to discovery infrastructure
 
 **[`ROADMAP.md`](ROADMAP.md)** lays out a proposed — not committed, not built — future direction: packaging this archive's actual strongest asset (the pre-registration → adversarial-review → decision-ledger methodology that produced the `U₁/₂` result below) as reusable discovery infrastructure, with `U₁/₂` kept permanently as its required first benchmark. Five staged milestones, from a 5-module MVP through a full product suite to a unified architecture; explicit non-goals carried over from this archive's own anti-overclaiming discipline. Read it as a prioritization argument, not a claim about what exists today.
