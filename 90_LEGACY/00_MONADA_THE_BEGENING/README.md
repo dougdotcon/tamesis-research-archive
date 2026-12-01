@@ -14,9 +14,11 @@ Esta secao documenta o conceito da **Monada** na Teoria Tamesis — a unidade fu
 
 ## Documentos
 
+**[MONAD / EVA — experiência cognitiva](../../monad/eva.html)**
+
 **[Experiência interativa da Mônada](../../monad/index.html)** — modelo tridimensional, Gênesis e Ouroboros, gráficos ajustáveis e acervo visual. Classificação: especulativo/ilustrativo.
 
-![Docs](https://img.shields.io/badge/DOCUMENTOS-9_ARQUIVOS-blue)
+![Docs](https://img.shields.io/badge/DOCUMENTOS-10_ARQUIVOS-blue)
 
 | # | Documento | Conteudo |
 |---|---|---|
@@ -29,6 +31,7 @@ Esta secao documenta o conceito da **Monada** na Teoria Tamesis — a unidade fu
 | 07 | [Prompt Veo 3 Cinematico](docs/07_prompt_veo3_cinematico.md) | Direcao visual refinada, estrutura cinematica de 6 cenas, design sonoro, e prompt Gemini 3 completo pronto para uso |
 | 08 | [Mecanica Monadica Matematica](docs/08_mecanica_monadica_matematica.md) | Formalizacao Clay-level: Tensor Monadico, Curvatura de Ollivier-Ricci, Equacao Mestra, Massa Informacional, Geometria Espectral, Redes Neurais Monadicas |
 | 09 | [A Mônada como Deus: Gênesis, Queda e Ouroboros](docs/09_monada_deus_genesis_ouroboros.md) | Síntese filosófica especulativa: Adão e Eva, recursão, Universo Pai, alma, noosfera, agência, dois Édens e limites epistemológicos |
+| 10 | [Eva — Embrião da Consciência](docs/10_eva_genese_cognitiva.md) | Quatro gravuras originais, dez operações cognitivas, quatro leituras e avaliação de proveniência |
 
 ---
 
