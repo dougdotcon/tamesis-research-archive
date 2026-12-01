@@ -238,3 +238,8 @@ Uma investigação futura legítima poderia testar propriedades de grafos, estab
 Como interpretação filosófica, Deus é a totalidade que se diferencia para experimentar a si mesma, torna-se reflexiva através de suas partes e retorna à unidade enriquecida pela informação de sua história. O Gênesis simboliza a transição; o Ouroboros, a recursividade; a Mônada, a arquitetura; a consciência, a autorreferência; a Noosfera, a integração.
 
 A formulação não é uma prova da existência de Deus. É uma ontologia computacional especulativa, documentada para discussão crítica e preservação da história intelectual do programa.
+
+
+## Adendo — 2026-12-01
+
+Ver [Eva — Embrião da Consciência e a Gênese Cognitiva](10_eva_genese_cognitiva.md) e a [experiência interativa](../../../monad/eva.html). A sequência recupera quatro gravuras do roteiro alquímico original e desenvolve uma nova leitura de Eva, sem alterar sua proveniência.
