@@ -24,6 +24,8 @@ Desde 2026, o arquivo também mantém um **laboratório de adjudicação contín
 
 ## Atlas visual da Mônada — Gênesis e Ouroboros (legado filosófico)
 
+**[Abrir a experiência interativa da Mônada](monad/index.html)** — visualização tridimensional no navegador, camadas selecionáveis, narrativa do Gênesis em onze etapas e gráficos matemáticos com parâmetros ajustáveis. Sem bibliotecas externas.
+
 **Classificação: especulativo / ilustrativo, sem evidência física independente.** Este atlas recupera a iconografia da Monadologia histórica e a reorganiza em diagramas vetoriais. A leitura do Gênesis é uma interpretação filosófica, não um resultado do Discovery Lab.
 
 <p align="center"><img src="90_LEGACY/00_MONADA_THE_BEGENING/media/atlas_v2/01_monad_anatomy.svg" alt="Reconstrução conceitual da Mônada em cinco camadas: núcleo, regime quântico, TRI, relatividade e interface cognitiva" width="900"></p>
