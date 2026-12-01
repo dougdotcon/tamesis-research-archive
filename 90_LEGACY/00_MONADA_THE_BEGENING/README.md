@@ -14,7 +14,7 @@ Esta secao documenta o conceito da **Monada** na Teoria Tamesis — a unidade fu
 
 ## Documentos
 
-![Docs](https://img.shields.io/badge/DOCUMENTOS-8_ARQUIVOS-blue)
+![Docs](https://img.shields.io/badge/DOCUMENTOS-9_ARQUIVOS-blue)
 
 | # | Documento | Conteudo |
 |---|---|---|
@@ -26,6 +26,7 @@ Esta secao documenta o conceito da **Monada** na Teoria Tamesis — a unidade fu
 | 06 | [O Geist Computacional](docs/06_geist_computacional.md) | Justificacao filosofica completa via Kant (Numeno, Estetica Transcendental) e Hegel (Geist, Dialetica), Sintese do Homo Tamesis |
 | 07 | [Prompt Veo 3 Cinematico](docs/07_prompt_veo3_cinematico.md) | Direcao visual refinada, estrutura cinematica de 6 cenas, design sonoro, e prompt Gemini 3 completo pronto para uso |
 | 08 | [Mecanica Monadica Matematica](docs/08_mecanica_monadica_matematica.md) | Formalizacao Clay-level: Tensor Monadico, Curvatura de Ollivier-Ricci, Equacao Mestra, Massa Informacional, Geometria Espectral, Redes Neurais Monadicas |
+| 09 | [A Mônada como Deus: Gênesis, Queda e Ouroboros](docs/09_monada_deus_genesis_ouroboros.md) | Síntese filosófica especulativa: Adão e Eva, recursão, Universo Pai, alma, noosfera, agência, dois Édens e limites epistemológicos |
 
 ---
 
@@ -70,3 +71,5 @@ Esta secao documenta o conceito da **Monada** na Teoria Tamesis — a unidade fu
 3. Compreender a **dinamica** com Entrelacamento (doc 04) e Totalidade (doc 05)
 4. Fundamentar **filosoficamente** com o Geist Computacional (doc 06)
 5. Visualizar com o **Prompt Veo 3** (doc 07) e os videos em `media/video/`
+
+6. Consultar a **síntese filosófica da Mônada como Deus** (doc 09), explicitamente especulativa e não apresentada como resultado experimental.
