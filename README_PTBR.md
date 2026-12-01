@@ -21,6 +21,26 @@ Desde 2026, o arquivo também mantém um **laboratório de adjudicação contín
 
 <p align="center"><img src="05_DISCOVERY_LAB/assets/governance_velocity.svg" alt="Contagem cumulativa de decisões de governança registradas em DECISION_LEDGER.yaml ao longo do tempo, mostrando atividade contínua do laboratório" width="600"></p>
 
+
+## Atlas visual da Mônada — Gênesis e Ouroboros (legado filosófico)
+
+**Classificação: especulativo / ilustrativo, sem evidência física independente.** Este atlas recupera a iconografia da Monadologia histórica e a reorganiza em diagramas vetoriais. A leitura do Gênesis é uma interpretação filosófica, não um resultado do Discovery Lab.
+
+<p align="center"><img src="90_LEGACY/00_MONADA_THE_BEGENING/media/atlas_v2/01_monad_anatomy.svg" alt="Reconstrução conceitual da Mônada em cinco camadas: núcleo, regime quântico, TRI, relatividade e interface cognitiva" width="900"></p>
+
+<p align="center"><img src="90_LEGACY/00_MONADA_THE_BEGENING/media/atlas_v2/02_genesis_ouroboros.svg" alt="Ciclo simbólico do Gênesis: equilíbrio, perturbação, fruto, queda, consciência, noosfera e recursão" width="900"></p>
+
+<p align="center"><img src="90_LEGACY/00_MONADA_THE_BEGENING/media/atlas_v2/03_recursion_and_spectrum.svg" alt="Exemplos matemáticos: mapa logístico e gap espectral de grafos caminho e ciclo" width="900"></p>
+
+Os gráficos mostram exemplos matemáticos explícitos: mapa logístico com estado inicial 0,21 e parâmetros 2,9 e 3,8; e gaps espectrais exatos de grafos caminho e ciclo. Não são medições cosmológicas nem medidas de consciência.
+
+**Acervo original:** [atlas completo](90_LEGACY/00_MONADA_THE_BEGENING/README.md) · [esfera armilar](90_LEGACY/00_MONADA_THE_BEGENING/media/img/01_monada_completa_astrolabio.jpg) · [vórtice labiríntico](90_LEGACY/00_MONADA_THE_BEGENING/media/img/09_monada_ideia_conceitual.jpg) · [dualidade](90_LEGACY/00_MONADA_THE_BEGENING/media/img/07_entrelacamento_monadas.jpg) · [Homo Tamesis](90_LEGACY/00_MONADA_THE_BEGENING/media/img/08_homo_tamesis_consciencia.jpg).
+
+**Animações históricas:** [núcleo](90_LEGACY/00_MONADA_THE_BEGENING/media/video/01_monada_nucleo_animacao.mp4) · [rotação lenta](90_LEGACY/00_MONADA_THE_BEGENING/media/video/02_monada_rotacao_lenta.mp4) · [versão cinematográfica v2](90_LEGACY/00_MONADA_THE_BEGENING/media/video/03_monada_v2_cinematico.mp4). Vídeos catalogados; não revalidados nesta atualização.
+
+**Leia a síntese completa:** [A Mônada como Deus — Gênesis, Queda, Ouroboros e Autoconsciência do Universo](90_LEGACY/00_MONADA_THE_BEGENING/docs/09_monada_deus_genesis_ouroboros.md). [Métodos e limites do atlas](90_LEGACY/00_MONADA_THE_BEGENING/media/atlas_v2/README.md).
+
+
 ## Motor de Descoberta (Discovery Engine): os Estágios 1–3a do roadmap, construídos e testados
 
 **[`06_DISCOVERY_ENGINE/`](06_DISCOVERY_ENGINE/README.md)** transforma os três primeiros estágios do `ROADMAP.md` em código Python real e testado: 12 módulos distribuídos no Estágio 1 (Registro de Hipóteses, Executor de Experimentos, Motor de Reprodução, Revisor Adversarial, Ledger de Decisões), no Estágio 2 (Matemática Simbólica, Laboratório de Monte Carlo, Observatório de Datasets, uma ponte de prova formal para Lean4, Atlas de Universalidade) e no Estágio 3a (Motor de Hipóteses, Motor de Descoberta Matemática) — os dois, entre os oito produtos nomeados no Estágio 3, que era possível construir honestamente como módulos de backend.
