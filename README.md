@@ -23,6 +23,8 @@ Since 2026, the archive has also run a **continuous adjudication laboratory** (`
 
 ## Monad visual atlas — Genesis and Ouroboros (philosophical legacy)
 
+**[Open the interactive Monad experience](monad/index.html)** — browser-based 3D visualization, selectable layers, an eleven-stage Genesis narrative and parameter-controlled mathematical plots. No external libraries.
+
 **Classification: speculative / illustrative, no independent physical evidence.** This atlas revisits the historical Monad iconography through vector diagrams. The Genesis interpretation is philosophical, not a Discovery Lab result.
 
 <p align="center"><img src="90_LEGACY/00_MONADA_THE_BEGENING/media/atlas_v2/01_monad_anatomy.svg" alt="Conceptual Monad reconstruction with five layers: core, quantum regime, TRI boundary, relativity and cognitive interface" width="900"></p>
