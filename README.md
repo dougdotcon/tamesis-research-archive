@@ -23,6 +23,10 @@ Since 2026, the archive has also run a **continuous adjudication laboratory** (`
 
 ## Monad visual atlas — Genesis and Ouroboros (philosophical legacy)
 
+**[MONAD / EVA — cognitive genesis](monad/eva.html)**: four recovered historical engravings and ten interactive cognitive operations. Eva as an embryo of reflective consciousness is a new philosophical interpretation, not a confirmed historical title or scientific result. [Documentation](90_LEGACY/00_MONADA_THE_BEGENING/docs/10_eva_genese_cognitiva.md).
+
+<p align="center"><img src="RECURSOS_PARA_PESQUISA/01_1_ALQUIMIA/imagens/01_saturacao_do_jardim.jpg" alt="Historical engraving of a fetal-position figure in a garden" width="220"> <img src="RECURSOS_PARA_PESQUISA/01_1_ALQUIMIA/imagens/02_mordida_termodinamica.jpg" alt="Historical engraving of the geometric fruit" width="220"></p>
+
 **[Open the interactive Monad experience](monad/index.html)** — browser-based 3D visualization, selectable layers, an eleven-stage Genesis narrative and parameter-controlled mathematical plots. No external libraries.
 
 **Classification: speculative / illustrative, no independent physical evidence.** This atlas revisits the historical Monad iconography through vector diagrams. The Genesis interpretation is philosophical, not a Discovery Lab result.
