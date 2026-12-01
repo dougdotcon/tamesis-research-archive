@@ -24,6 +24,10 @@ Desde 2026, o arquivo também mantém um **laboratório de adjudicação contín
 
 ## Atlas visual da Mônada — Gênesis e Ouroboros (legado filosófico)
 
+**[MONAD / EVA — gênese cognitiva](monad/eva.html)**: quatro gravuras históricas recuperadas e dez operações cognitivas interativas. Eva como embrião da consciência reflexiva é uma interpretação filosófica nova, não título histórico confirmado nem resultado científico. [Documentação](90_LEGACY/00_MONADA_THE_BEGENING/docs/10_eva_genese_cognitiva.md).
+
+<p align="center"><img src="RECURSOS_PARA_PESQUISA/01_1_ALQUIMIA/imagens/01_saturacao_do_jardim.jpg" alt="Gravura histórica de figura em posição fetal no jardim" width="220"> <img src="RECURSOS_PARA_PESQUISA/01_1_ALQUIMIA/imagens/02_mordida_termodinamica.jpg" alt="Gravura histórica do fruto geométrico" width="220"></p>
+
 **[Abrir a experiência interativa da Mônada](monad/index.html)** — visualização tridimensional no navegador, camadas selecionáveis, narrativa do Gênesis em onze etapas e gráficos matemáticos com parâmetros ajustáveis. Sem bibliotecas externas.
 
 **Classificação: especulativo / ilustrativo, sem evidência física independente.** Este atlas recupera a iconografia da Monadologia histórica e a reorganiza em diagramas vetoriais. A leitura do Gênesis é uma interpretação filosófica, não um resultado do Discovery Lab.
