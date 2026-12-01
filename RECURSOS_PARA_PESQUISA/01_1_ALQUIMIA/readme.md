@@ -38,6 +38,9 @@ Se os módulos de Física e Matemática são o *Back-End* (o código-fonte difí
 | [06](06_o_motor_holografico_da_realidade.md) | **O Motor Holográfico da Realidade** | Termodinâmica de Buracos Negros (Bekenstein-Hawking) |
 | [07](07_roteiro_visual_e_simbolico.md) | **Roteiro Visual e Simbólico** | A Estética do Sistema (Diagramas de Fluxo Simbólicos) |
 
+
+**Síntese complementar (2026-12-01):** [A Mônada como Deus — Gênesis, Queda, Ouroboros e Autoconsciência do Universo](../../90_LEGACY/00_MONADA_THE_BEGENING/docs/09_monada_deus_genesis_ouroboros.md). Integra os capítulos 03–06 à Monadologia histórica; interpretação metafísica, não validação científica.
+
 ---
 
 ## 🔑 Dicionário de Tradução (Kernel <-> Alquimia)
