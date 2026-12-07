@@ -39,3 +39,5 @@ No claim of supernatural communication, diagnostic ability, universal dream dict
 ![Conceptual network and exact XOR information example](integral.svg)
 
 The extension distinguishes operational relational recurrence from a literally timeless ontology; includes psyche as an operator, observer-relative information, event segmentation, information loss and falsifiable comparisons. The figure is conceptual and analytic, not empirical. The original ADCF protocols and benchmark remain unchanged.
+
+Controle matemático: [código de enumeração](integral_exact.mjs) · [resultado exato](integral_exact.json). No XOR, observar os dois bits pareados permite 100% de acurácia ótima, contra 50% com um bit; controle Y=A não exige ambos. Não é um experimento humano.
