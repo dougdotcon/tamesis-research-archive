@@ -1,0 +1,15 @@
+{
+  "classification": "exact enumeration; not human data",
+  "results": {
+    "y": {
+      "A": 0.5,
+      "B": 0.5,
+      "AB": 1
+    },
+    "control": {
+      "A": 1,
+      "B": 0.5,
+      "AB": 1
+    }
+  }
+}
