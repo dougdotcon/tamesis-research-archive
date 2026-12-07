@@ -62,3 +62,6 @@ flowchart TD
  E2 <--> R
 ```
 An alternative model removes M and retains individual nervous systems plus shared environment. These graphs are currently observationally equivalent for the proposed protocols. Jung's transcendent function offers a historical metaphor for a third adaptive response to opposing demands; it does not demonstrate the Bulk.
+
+## Extension: integral experiential unity and recursive psyche
+See [IEUH / MRRP](INTEGRAL_EXPERIENCE.md) for the later proposal that episodes are observer-dependent projections, with a distinct operational recurrent model and a speculative timeless totality. The time-indexed equations above remain valid as candidate operational models; they do not establish the ontology.
