@@ -243,3 +243,6 @@ A formulação não é uma prova da existência de Deus. É uma ontologia comput
 ## Adendo — 2026-12-01
 
 Ver [Eva — Embrião da Consciência e a Gênese Cognitiva](10_eva_genese_cognitiva.md) e a [experiência interativa](../../../monad/eva.html). A sequência recupera quatro gravuras do roteiro alquímico original e desenvolve uma nova leitura de Eva, sem alterar sua proveniência.
+
+## Adendo de 2026-12-07 — Unidade experiencial
+A extensão [IEUH/MRRP](../../../monad/adcf/INTEGRAL_EXPERIENCE.md) distingue o Ouroboros como recorrência temporal de uma totalidade literalmente atemporal, e investiga informação relacional e filtros. A ontologia da Mônada continua especulativa; não há nova validação.
