@@ -25,3 +25,6 @@ No sensory result here differentiates neural-only from Bulk models. A future Bul
 
 ## Data governance and reproducibility
 Keep free dream narratives and identifiers on participants' devices, separate consent from data; never commit sensitive raw text, names or medical details. Export only necessary deidentified fields, with explicit consent; consider reidentification risks. Version code and protocol; hash locked preregistration; document exclusions, all seeds, negative results and independent review. The browser demonstration does not save anything unless the user exports. 
+
+## P5 — relational unity extension
+See [INTEGRAL_TESTS.md](INTEGRAL_TESTS.md) for controlled segmentation, relational versus sequential benchmarks, and additional longitudinal fields. The same privacy, safety, blinding and preregistration constraints apply.
