@@ -52,6 +52,13 @@ The plots show explicit mathematical examples: the logistic map with initial sta
 
 Proposed extension of the Monad cognitive atlas: dream reports as partial readouts of adaptive reorganization, latent affect, relational transfer and self-models. The synthetic benchmark is illustrative; human protocols are not yet executed; Bulk ontology remains speculative. No existing adjudication verdict is changed.
 
+
+## Integral Experiential Unity — IEUH / MRRP
+
+**[Theory and formalization (PT-BR)](monad/adcf/INTEGRAL_EXPERIENCE.md)** · [Candidate claims and experimental protocols](monad/adcf/INTEGRAL_TESTS.md) · [Bibliography](monad/adcf/INTEGRAL_REFERENCES.md) · [Visual model and exact XOR illustration](monad/adcf/integral.svg).
+
+Proposed extension (2026-12-07): experiences as partial projections of a relational whole, psyche as filtering operator, recurrent feedback and local self-models. The operational graph model is testable; the timeless Uno/Bulk remains speculative. No new empirical result or central adjudication verdict is claimed.
+
 ## Roadmap: from research archive to discovery infrastructure
 
 **[`ROADMAP.md`](ROADMAP.md)** lays out a proposed — not committed, not built — future direction: packaging this archive's actual strongest asset (the pre-registration → adversarial-review → decision-ledger methodology that produced the `U₁/₂` result below) as reusable discovery infrastructure, with `U₁/₂` kept permanently as its required first benchmark. Five staged milestones, from a 5-module MVP through a full product suite to a unified architecture; explicit non-goals carried over from this archive's own anti-overclaiming discipline. Read it as a prioritization argument, not a claim about what exists today.
