@@ -22,6 +22,11 @@ Desde 2026, o arquivo também mantém um **laboratório de adjudicação contín
 <p align="center"><img src="05_DISCOVERY_LAB/assets/governance_velocity.svg" alt="Contagem cumulativa de decisões de governança registradas em DECISION_LEDGER.yaml ao longo do tempo, mostrando atividade contínua do laboratório" width="600"></p>
 
 
+## Unidade experiencial informacional — IEUH / MRRP
+
+[Hipótese e formalização](monad/adcf/INTEGRAL_EXPERIENCE.md) · [Alegações e protocolos](monad/adcf/INTEGRAL_TESTS.md) · [Referências](monad/adcf/INTEGRAL_REFERENCES.md) · [Diagrama e gráfico analítico](monad/adcf/integral.svg). Extensão proposta da pesquisa cognitiva: recortes relacionais, filtros e feedback; a ontologia atemporal permanece especulativa, sem validação experimental.
+
+
 ## Atlas visual da Mônada — Gênesis e Ouroboros (legado filosófico)
 
 **[MONAD / EVA — gênese cognitiva](monad/eva.html)**: quatro gravuras históricas recuperadas e dez operações cognitivas interativas. Eva como embrião da consciência reflexiva é uma interpretação filosófica nova, não título histórico confirmado nem resultado científico. [Documentação](90_LEGACY/00_MONADA_THE_BEGENING/docs/10_eva_genese_cognitiva.md).
