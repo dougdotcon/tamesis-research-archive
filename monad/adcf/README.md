@@ -31,3 +31,11 @@ flowchart LR
 ```
 
 No claim of supernatural communication, diagnostic ability, universal dream dictionary, or experimentally established shared soul. The personal origin of the hypothesis is anonymized. This framework is not a substitute for medical or psychological care.
+
+## Extension v0.2 — integral experiential unity
+
+[IEUH / MRRP theory (PT-BR)](INTEGRAL_EXPERIENCE.md) · [Claims and tests](INTEGRAL_TESTS.md) · [Additional references](INTEGRAL_REFERENCES.md).
+
+![Conceptual network and exact XOR information example](integral.svg)
+
+The extension distinguishes operational relational recurrence from a literally timeless ontology; includes psyche as an operator, observer-relative information, event segmentation, information loss and falsifiable comparisons. The figure is conceptual and analytic, not empirical. The original ADCF protocols and benchmark remain unchanged.
