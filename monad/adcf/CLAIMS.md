@@ -12,3 +12,5 @@
 | ADCF-O1 | speculative / unidentifiable | Shared non-individuated Bulk with bidirectional coupling | No specified differential observable; not a scientific test until one exists |
 
 Status rules: proposal -> feasibility -> locked preregistration -> executed -> independent replication -> verdict. No promotion based on a simulation, subjective resonance, a single dream or a p-value alone. Null/negative/inconclusive results remain in the archive. Hypotheses H1–H5 require explicit operational definitions and effect thresholds prior to confirmatory analysis. H3 benchmark is a synthetic demonstration of how to compare algorithms, not a neural result.
+
+Additional candidate claims IEUH-H1–H5 and speculative claims IEUH-O1–O3 are tracked separately in [INTEGRAL_TESTS.md](INTEGRAL_TESTS.md). None is promoted to the central Discovery Lab ledger.
