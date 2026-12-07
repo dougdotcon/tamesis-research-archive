@@ -46,6 +46,12 @@ The plots show explicit mathematical examples: the logistic map with initial sta
 **Full synthesis (Portuguese):** [The Monad as God — Genesis, Fall, Ouroboros and the Self-awareness of the Universe](90_LEGACY/00_MONADA_THE_BEGENING/docs/09_monada_deus_genesis_ouroboros.md). [Atlas methods and limitations](90_LEGACY/00_MONADA_THE_BEGENING/media/atlas_v2/README.md).
 
 
+## Adaptive Dream Compilation Framework (ADCF)
+
+**[Research framework and protocols](monad/adcf/README.md)** · [Theory and diagrams](monad/adcf/THEORY.md) · [Sensory lab](monad/adcf/lab.html) · [Synthetic benchmark](monad/adcf/benchmark.synthetic.json).
+
+Proposed extension of the Monad cognitive atlas: dream reports as partial readouts of adaptive reorganization, latent affect, relational transfer and self-models. The synthetic benchmark is illustrative; human protocols are not yet executed; Bulk ontology remains speculative. No existing adjudication verdict is changed.
+
 ## Roadmap: from research archive to discovery infrastructure
 
 **[`ROADMAP.md`](ROADMAP.md)** lays out a proposed — not committed, not built — future direction: packaging this archive's actual strongest asset (the pre-registration → adversarial-review → decision-ledger methodology that produced the `U₁/₂` result below) as reusable discovery infrastructure, with `U₁/₂` kept permanently as its required first benchmark. Five staged milestones, from a 5-module MVP through a full product suite to a unified architecture; explicit non-goals carried over from this archive's own anti-overclaiming discipline. Read it as a prioritization argument, not a claim about what exists today.
