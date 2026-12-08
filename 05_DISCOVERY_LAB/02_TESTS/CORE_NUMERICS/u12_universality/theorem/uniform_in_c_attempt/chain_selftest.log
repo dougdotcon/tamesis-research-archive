@@ -1,9 +1,0 @@
-=== self-test: chain.py ===
-  K=0,1 closed forms, n=1..12 : OK
-  K=2 table n=2..8 (THEOREM.md SS7.4)      : OK
-  K=6 closed form n=7..11 (k6_attempt SS1.2): OK
-    phi_7^{(6)} = 355081/823543  (archive: 355081/823543)
-  mixture identity (7.1) n=2..7            : OK
-  phi(n,0)=1 ; phi(n,n)=Q(n)/n (random map): OK
-  float engines vs exact                   : OK
-  phi_K, K=0..6: ['1', '2/3', '8/15', '16/35', '128/315', '256/693', '1024/3003']

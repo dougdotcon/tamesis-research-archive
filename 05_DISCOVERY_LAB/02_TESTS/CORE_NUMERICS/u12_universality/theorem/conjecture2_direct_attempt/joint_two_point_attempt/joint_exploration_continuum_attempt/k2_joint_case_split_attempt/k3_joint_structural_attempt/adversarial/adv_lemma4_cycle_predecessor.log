@@ -1,7 +1,0 @@
-Total dest functions checked: 64 (expect 64)
-Total (dest, cyclic s) instances checked: 78
-Failures (uniqueness violated): 0
-
-Number of (dest, cyclic s) instances with an EXTRA non-cyclic incoming edge into ARC(s) (the 'inert extra source' scenario Lemma 4 discusses): 27
-
-LEMMA4_UNIQUENESS_OK: True

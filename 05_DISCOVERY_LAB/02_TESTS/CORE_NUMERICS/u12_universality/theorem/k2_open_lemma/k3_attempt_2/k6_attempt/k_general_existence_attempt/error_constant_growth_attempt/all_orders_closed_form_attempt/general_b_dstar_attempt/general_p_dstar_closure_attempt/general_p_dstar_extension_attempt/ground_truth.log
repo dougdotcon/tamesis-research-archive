@@ -1,6 +1,0 @@
-=== ground_truth.py (extension front): sanity checks ===
-p=1,b=0 vs r/4*varphi_r: r=0..59, fails=0
-p=2,b=0 vs r(3r+1)/32*varphi_r - r/12: r=0..59, fails=0
-p=1,4 b=1 vs PROVED formulas: r=0..79, fails=0
-r<p vanishing (p up to 20): 1044 checks, fails=0
-=== all ground_truth.py sanity checks passed ===

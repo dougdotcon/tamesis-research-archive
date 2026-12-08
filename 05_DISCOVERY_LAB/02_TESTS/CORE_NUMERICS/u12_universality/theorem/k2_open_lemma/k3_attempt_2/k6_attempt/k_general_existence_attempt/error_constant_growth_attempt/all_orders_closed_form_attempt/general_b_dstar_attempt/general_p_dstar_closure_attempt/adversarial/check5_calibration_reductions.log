@@ -1,4 +1,0 @@
-p=4,b=1: r=0..249, 250 match, 0 mismatch
-p=3,b=1: r=0..249, 250 match, 0 mismatch
-p=2,b=3: r=0..249, 250 match, 0 mismatch
-TOTAL: 750 checks, 0 mismatches

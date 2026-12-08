@@ -1,9 +1,0 @@
-PART 3: spot check x=3 (s02c regime) -- eps=0.1, z in {200,1000}, ratios {0.1,0.5,0.9}
-z=   200 h/y= 0.10  z^2*err = -0.0392467
-z=   200 h/y= 0.50  z^2*err = -0.0392467
-z=   200 h/y= 0.90  z^2*err = -0.0392467
-z=  1000 h/y= 0.10  z^2*err = -0.0383265
-z=  1000 h/y= 0.50  z^2*err = -0.0383265
-z=  1000 h/y= 0.90  z^2*err = -0.0383265
-
-Target's claimed table (Sec 4.3): z^2*err approx -0.039 at z=200, -0.038 at z=1000, constant across ratios.

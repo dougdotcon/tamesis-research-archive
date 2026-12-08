@@ -1,6 +1,0 @@
-n=2000 K=2 trials=40000 seed=20260874100: p_hat=0.33030 se=0.00235 target=1/3=0.33333 diff=-0.00303 z=-1.29 n*diff=-6.07 [39.1s]
-n=2000 K=3 trials=40000 seed=20260874101: p_hat=0.24940 se=0.00216 target=1/4=0.25000 diff=-0.00060 z=-0.28 n*diff=-1.20 [39.6s]
-n=2000 K=4 trials=40000 seed=20260874102: p_hat=0.20128 se=0.00200 target=1/5=0.20000 diff=+0.00127 z=+0.64 n*diff=+2.55 [38.6s]
-n=2000 K=5 trials=40000 seed=20260874103: p_hat=0.16445 se=0.00185 target=1/6=0.16667 diff=-0.00222 z=-1.20 n*diff=-4.43 [38.9s]
-
-Saved second_moment_bridge_mc_results.json

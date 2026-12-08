@@ -1,5 +1,0 @@
-  T=1e+04: media=+0.0123 var=1.6142+-0.0454 skew=-0.746 kurt=+1.170 | A=(1/2)loglogT=1.1102 (z=+11.1) B=loglogT=2.2203 (z=-13.3) | KS_A D=0.0646 p=5.61e-15 | 0.0s
-  T=1e+06: media=-0.0001 var=1.9713+-0.0592 skew=-0.745 kurt=+1.607 | A=(1/2)loglogT=1.3129 (z=+11.1) B=loglogT=2.6258 (z=-11.1) | KS_A D=0.0511 p=1.52e-09 | 0.8s
-  T=1e+08: media=-0.0132 var=2.2106+-0.0680 skew=-0.813 kurt=+1.790 | A=(1/2)loglogT=1.4567 (z=+11.1) B=loglogT=2.9135 (z=-10.3) | KS_A D=0.0595 p=9.10e-13 | 10.4s
-  T=1e+10: media=-0.0016 var=2.3471+-0.0729 skew=-0.775 kurt=+1.859 | A=(1/2)loglogT=1.5683 (z=+10.7) B=loglogT=3.1366 (z=-10.8) | KS_A D=0.0569 p=1.04e-11 | 42.5s
-[item6] salvo item6_selberg_result.json

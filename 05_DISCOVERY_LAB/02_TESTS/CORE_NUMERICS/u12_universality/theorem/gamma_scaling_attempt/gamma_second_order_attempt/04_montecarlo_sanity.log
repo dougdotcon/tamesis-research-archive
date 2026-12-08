@@ -1,6 +1,0 @@
-Monte Carlo sanity check of Definition 1 vs exact A_k-sum formula
-(seed block reserved: 20260872000-20260873000, entropy=20260872000)
-==============================================================================
-n=  60 gamma=0.500  exact phi=0.180279  MC phi=0.179625 (+-0.001110, 60000 trials, empirical 3*SEM)  within band=True
-n= 100 gamma=0.300  exact phi=0.171126  MC phi=0.172047 (+-0.001070, 60000 trials, empirical 3*SEM)  within band=True
-n= 150 gamma=0.700  exact phi=0.104878  MC phi=0.104921 (+-0.000659, 60000 trials, empirical 3*SEM)  within band=True

@@ -1,9 +1,0 @@
-Exemplo minimo: a=997.2127258534218  L=490.4368340493388
-  (a + L/2) - L/2 = 997.2127258534217  (deveria ser == a)
-  erro = -1.137e-13 (ULP-scale, negativo)
-
-V (metodo do primario, com bug)     = 1.244320
-V (metodo corrigido, sem round-trip) = 0.245910
-V (brute-force, grade ultrafina)     = 0.245910
-
-Diferenca bug vs correto: +0.998411 (BUG CONFIRMADO)

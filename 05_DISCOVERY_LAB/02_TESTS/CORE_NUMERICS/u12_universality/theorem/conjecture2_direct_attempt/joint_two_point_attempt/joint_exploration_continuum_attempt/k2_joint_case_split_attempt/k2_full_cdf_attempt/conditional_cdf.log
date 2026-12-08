@@ -1,9 +1,0 @@
-Verifying conditional CDF closed form vs reduced model (decomposition_theorem.py's independent enumeration)
-  n=5 L0=1 L1=1: OK, exact match every k
-  n=5 L0=2 L1=2: OK, exact match every k
-  n=7 L0=3 L1=2: OK, exact match every k
-  n=8 L0=4 L1=3: OK, exact match every k
-  n=9 L0=2 L1=5: OK, exact match every k
-
-============================================================
-Conditional CDF closed form CONFIRMED (exact match on every k, every tested (n,L0,L1)).

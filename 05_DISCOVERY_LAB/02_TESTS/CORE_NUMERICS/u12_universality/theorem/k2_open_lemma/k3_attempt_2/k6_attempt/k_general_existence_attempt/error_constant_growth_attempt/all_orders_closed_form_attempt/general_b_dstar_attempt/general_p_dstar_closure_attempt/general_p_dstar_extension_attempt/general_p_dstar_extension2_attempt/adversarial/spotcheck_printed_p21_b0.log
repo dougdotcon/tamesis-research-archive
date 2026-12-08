@@ -1,6 +1,0 @@
-r=21: printed-formula=match [OK]
-r=25: printed-formula=match [OK]
-r=50: printed-formula=match [OK]
-r=100: printed-formula=match [OK]
-r=150: printed-formula=match [OK]
-spotcheck_printed_p21_b0: 5 checks, 0 fails

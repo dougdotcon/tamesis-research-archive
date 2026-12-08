@@ -1,4 +1,0 @@
-calibration vs 5 PROVED formulas, r=0..60: 305 checks, fails=0
-r<p vanishing, p=1..20, b in {0,1,2,7,30}: 1050 checks
-TOTAL ground-truth self-checks: 1355, fails=0
-ALL REFEREE GROUND-TRUTH SELF-CHECKS PASSED

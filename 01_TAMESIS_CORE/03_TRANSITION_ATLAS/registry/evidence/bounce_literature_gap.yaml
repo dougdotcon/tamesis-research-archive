@@ -1,7 +1,0 @@
-evidence_id: bounce_literature_gap
-evidence_type: theoretical_gap
-claim: "holographic bound does not by itself derive a nonsingular bounce"
-result: "action, stability and spectrum remain pending"
-uncertainty: {value: null, unit: dimensionless, status: unquantified}
-source: {type: secondary, citation: "candidate holographic-bounce literature"}
-provenance: {source_type: limitation_record, status: primary_derivation_pending}

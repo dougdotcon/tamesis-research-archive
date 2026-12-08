@@ -1,5 +1,0 @@
-[edb/robust] n_pre_raw=107360 n_post_raw=20170
-[edb/robust] DONE in 101.2s -> /home/user/TamesisTheoryCompleteResearchArchive/05_DISCOVERY_LAB/02_TESTS/TRI_RG/permutation_entropy/analysis/result_edb_robust.json
-[edb/robust] status=ok
-[edb/robust] PCI_pre=13.416451388477514 PCI_post=13.203217319919103 delta_PCI=-0.21323406855841043 p_PCI=1.0
-[edb/robust] MCI_pre=0.7370237817554188 MCI_post=0.988467153626541 delta_MCI=0.2514433718711222 p_MCI=0.99

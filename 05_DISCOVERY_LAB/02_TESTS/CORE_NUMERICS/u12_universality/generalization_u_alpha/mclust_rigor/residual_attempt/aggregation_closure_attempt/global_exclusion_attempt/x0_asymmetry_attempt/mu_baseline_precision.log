@@ -1,8 +1,0 @@
-# mu_baseline_precision | started 2026-08-22T21:37:04Z
-# own implementation, SeedSequence(20260822945)
-      n      c   n_rep |     phi_mc       sem |     phi_U |    dev%       z |    n*dev%  sqrt(n)*dev%
-   4096   50.0  200000 |   0.125814  0.000147 |  0.125331 | +0.385%   +3.28 |    1576.6         24.63
-  16384   50.0  100000 |   0.125420  0.000207 |  0.125331 | +0.071%   +0.43 |    1158.4          9.05
-  65536   50.0   40000 |   0.125181  0.000328 |  0.125331 | -0.120%   -0.46 |   -7856.7        -30.69
-# wall 218.6 s
-# saved mu_baseline_precision_results.json

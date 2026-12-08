@@ -1,3 +1,0 @@
-T0 re-check (referee, seed=20260828100, N=30)
-  R_mask == seed_mask exactly at b=1: violations=0/30  OK
-  rho_formula (=c/n) = 0.015259   rho_meas = 0.015319+/-0.000079  z=+0.758  OK

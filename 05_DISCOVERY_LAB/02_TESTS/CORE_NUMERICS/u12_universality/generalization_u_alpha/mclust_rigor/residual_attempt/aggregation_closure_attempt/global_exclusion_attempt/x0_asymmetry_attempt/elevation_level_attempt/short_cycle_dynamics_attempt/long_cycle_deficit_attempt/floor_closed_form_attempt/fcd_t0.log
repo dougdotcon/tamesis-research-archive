@@ -1,7 +1,0 @@
-direct: phi_far=0.027497 +- 0.000015  (n_pts=125112616)
-binned (measured-count weighted): phi_far=0.027497  (n_pts=125112616)
-binned (theoretical uniform-width weighted): phi_far=0.027701
-direct - theoretical_weighted = -0.000203  z (vs direct SEM) = -13.907
-T0 FAILED
-
-phi_U(c) = 0.028025

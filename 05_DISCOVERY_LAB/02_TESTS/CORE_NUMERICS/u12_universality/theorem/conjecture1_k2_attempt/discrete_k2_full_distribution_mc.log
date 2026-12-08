@@ -1,5 +1,0 @@
-Running discrete K=2 simulation: n=10000, trials=10000 ...
-done in 63.6s
-KS D=0.00799 p=0.5423 (n_discrete=10000, trials=10000)
-mean(M2/n)=0.535245 +/- 0.002201  vs phi_2=8/15=0.533333  z=+0.87
-saved /tmp/claude-0/-home-user-TamesisTheoryCompleteResearchArchive/e9ab1ff0-e9f9-5b73-816d-aec417acf7b1/scratchpad/r4_discrete_finite_n_mc.json

@@ -1,6 +1,0 @@
-gate,criterion,threshold_source,evidence_required,status
-A0,select at least one particle-specific candidate with separable signal and acceptable readout power,previous decision-oriented error budget + combined uncertainty agreement,real raw hardware data,not_evaluated_hardware
-A1,"locked up/down sweep, equilibrium verified, coverage 90-98%, agreement <=2 combined sigma",previous decision-oriented error budget + combined uncertainty agreement,real raw hardware data,not_evaluated_hardware
-A2,"tau_th, readout heating, R_th and C_eff recovered on locked pulses",previous decision-oriented error budget + combined uncertainty agreement,real raw hardware data,not_evaluated_hardware
-A3,calibration transfer and low perturbation demonstrated,previous decision-oriented error budget + combined uncertainty agreement,real raw hardware data,not_evaluated_hardware
-A4,"two-channel triangulation, tau_th and total uncertainty demonstrated",previous decision-oriented error budget + combined uncertainty agreement,real raw hardware data,not_evaluated_hardware

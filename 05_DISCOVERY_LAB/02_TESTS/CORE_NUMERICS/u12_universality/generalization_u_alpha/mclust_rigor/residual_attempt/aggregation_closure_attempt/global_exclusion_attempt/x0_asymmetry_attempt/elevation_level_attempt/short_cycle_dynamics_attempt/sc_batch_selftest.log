@@ -1,6 +1,0 @@
-sc_batch.py selftest -- batched peeling vs sc_engine's per-instance peeling
-  batched peeling: 40 instances, n=8192: 1.9477s total, 1602 rounds
-  per-instance peeling (cross-check): 0.2505s total
-  mismatches: 0 / 40  OK
-
-(timing) production scale: n=65536, b=100, c=1000, batch M=500

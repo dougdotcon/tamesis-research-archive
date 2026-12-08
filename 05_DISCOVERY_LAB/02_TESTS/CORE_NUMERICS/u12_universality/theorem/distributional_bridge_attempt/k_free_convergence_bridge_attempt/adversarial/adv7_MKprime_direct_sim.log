@@ -1,3 +1,0 @@
-K= 3 trials= 60000  MC mean=0.458140  target varphi_K=0.457143  diff=0.00100  sup|empCDF-exactCDF| (19-pt grid)=0.00473  (expected MC noise scale ~ 1/sqrt(trials) ~= 0.00408)
-K= 7 trials= 60000  MC mean=0.318147  target varphi_K=0.318260  diff=0.00011  sup|empCDF-exactCDF| (19-pt grid)=0.00153  (expected MC noise scale ~ 1/sqrt(trials) ~= 0.00408)
-K=15 trials= 40000  MC mean=0.223036  target varphi_K=0.223294  diff=0.00026  sup|empCDF-exactCDF| (19-pt grid)=0.00206  (expected MC noise scale ~ 1/sqrt(trials) ~= 0.00500)

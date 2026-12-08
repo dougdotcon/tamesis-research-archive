@@ -1,5 +1,0 @@
-n=  12, trials=30000: mismatches=0/30000, cells hit=6995/7776, collisions=18582, fixed-points=10492
-n=  25, trials=500000: mismatches=0/500000, cells hit=7776/7776, collisions=173168, fixed-points=92383
-n= 150, trials=25000: mismatches=0/25000, cells hit=6742/7776, collisions=1553, fixed-points=802
-TOTAL: 0 mismatches / 555000 trials
-ALL CHECKS PASSED

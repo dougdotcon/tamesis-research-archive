@@ -1,5 +1,0 @@
-{'n': 4, 'total': 24, 'n_topologies': 6, 'ok_a_uniform_topology': True, 'ok_b_uniform_gaps': True, 'ok_b_value_matches_(n-3)!': True, 'ok_independence_sigma_gaps': True, 'ok_governing_source_reindex_matches': True}
-{'n': 5, 'total': 120, 'n_topologies': 6, 'ok_a_uniform_topology': True, 'ok_b_uniform_gaps': True, 'ok_b_value_matches_(n-3)!': True, 'ok_independence_sigma_gaps': True, 'ok_governing_source_reindex_matches': True}
-{'n': 6, 'total': 720, 'n_topologies': 6, 'ok_a_uniform_topology': True, 'ok_b_uniform_gaps': True, 'ok_b_value_matches_(n-3)!': True, 'ok_independence_sigma_gaps': True, 'ok_governing_source_reindex_matches': True}
-{'n': 7, 'total': 5040, 'n_topologies': 6, 'ok_a_uniform_topology': True, 'ok_b_uniform_gaps': True, 'ok_b_value_matches_(n-3)!': True, 'ok_independence_sigma_gaps': True, 'ok_governing_source_reindex_matches': True}
-ALL CHECKS PASS

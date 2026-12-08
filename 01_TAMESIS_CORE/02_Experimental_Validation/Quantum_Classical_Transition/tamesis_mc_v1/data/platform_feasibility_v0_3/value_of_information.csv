@@ -1,7 +1,0 @@
-demonstrator,uncertainty_reduction,cost_relative,early_rejection_value
-A_thermometry,0.35,0.3,0.95
-B_local_pressure,0.3,0.35,0.9
-C_trajectory_phase,0.18,0.2,0.65
-D_integrated_telemetry,0.45,0.75,0.55
-E_below_Mc,0.25,0.4,0.8
-F_threshold_scan,0.2,0.8,0.25

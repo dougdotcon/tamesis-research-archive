@@ -1,4 +1,0 @@
-lcd_diagnostic.py T0 -- b=1 engine sanity, n=65536 c=1000, 20 instances, seed=20260827000
-  R_mask == seed_mask exactly at b=1: violations=0/20  OK
-  rho_formula (=c/n) = 0.015259   rho_meas = 0.015117+-0.000077  z=-1.84  OK
-  T0 PASSED

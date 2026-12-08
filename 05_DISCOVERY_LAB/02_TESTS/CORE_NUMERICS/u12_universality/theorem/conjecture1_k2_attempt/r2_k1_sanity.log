@@ -1,6 +1,0 @@
-marginal density of D1 within self-branch: 1 - d1
-f_self(x) [M1=1-D1] = x
-f_out(x) [M1=1-m1] = x
-f_M1(x) = f_self+f_out = 2*x
-Matches 2x: True
-mean check (should be phi_1=2/3): 2/3

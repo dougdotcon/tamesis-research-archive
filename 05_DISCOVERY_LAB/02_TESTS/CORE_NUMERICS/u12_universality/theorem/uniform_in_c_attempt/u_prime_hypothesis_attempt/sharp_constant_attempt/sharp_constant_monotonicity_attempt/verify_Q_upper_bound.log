@@ -1,5 +1,0 @@
-=== T4: Q(n) < sqrt(pi n/2) - 1/3 + (1/11) sqrt(pi/(2n)), exact Q(n) via Fraction ===
-n in dense 1..600 + sparse to n=10000 (612 points): violations=0
-worst (smallest) margin: n=10000, margin=9.7906624e-5
-margin at n=1: 0.033918452829030575  (largest slack, small-n regime)
-margin at n=10000: 9.7906623998965e-05  (smallest slack in this sample -- shrinks like ~(1/132)*sqrt(pi/(2n)) but the derivation guarantees it stays POSITIVE for every finite n, since every step above is a proved inequality, not an asymptotic approximation)

@@ -1,7 +1,0 @@
-evidence_id: hubble_anomaly_record
-evidence_type: observational_anomaly
-claim: "early/late H0 inference difference is dataset and model dependent"
-result: "recorded as anomaly, not physical transition"
-uncertainty: {value: null, unit: km s^-1 Mpc^-1, status: dataset_dependent}
-source: {type: primary, references: [planck_h0, shoes_h0]}
-provenance: {source_type: literature_registry, status: source_audit_required}

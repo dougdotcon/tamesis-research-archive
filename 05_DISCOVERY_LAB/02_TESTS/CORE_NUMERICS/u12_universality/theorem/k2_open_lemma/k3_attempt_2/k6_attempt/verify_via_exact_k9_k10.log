@@ -1,4 +1,0 @@
-K=9: limit=65536/230945 (phi_9=65536/230945, match=True)
-       1/n coeff=147456/230945  K*phi_K/4=147456/230945  match=True
-K=10: limit=262144/969969 (phi_10=262144/969969, match=True)
-       1/n coeff=655360/969969  K*phi_K/4=655360/969969  match=True

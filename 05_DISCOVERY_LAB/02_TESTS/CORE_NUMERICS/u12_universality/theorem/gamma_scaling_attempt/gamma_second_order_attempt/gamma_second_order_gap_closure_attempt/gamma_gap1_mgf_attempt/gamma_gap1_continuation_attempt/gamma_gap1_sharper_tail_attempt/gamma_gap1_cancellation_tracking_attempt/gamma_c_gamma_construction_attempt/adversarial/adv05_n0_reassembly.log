@@ -1,6 +1,0 @@
-Independent Ex4 built, lambdifying...
-
-Independent n0(gamma) bisection at 3 sample gamma (fresh implementation):
-  gamma=0.5: my n0=10^16.462757  (best margin=1.1)  target(front's v2)=10^16.4628  |diff|=4.298e-5 decades
-  gamma=0.9: my n0=10^10.153568  (best margin=1.1)  target(front's v2)=10^10.1536  |diff|=3.227e-5 decades
-  gamma=0.01: my n0=10^31.411661  (best margin=1.01)  target(front's v2)=10^31.4117  |diff|=3.857e-5 decades

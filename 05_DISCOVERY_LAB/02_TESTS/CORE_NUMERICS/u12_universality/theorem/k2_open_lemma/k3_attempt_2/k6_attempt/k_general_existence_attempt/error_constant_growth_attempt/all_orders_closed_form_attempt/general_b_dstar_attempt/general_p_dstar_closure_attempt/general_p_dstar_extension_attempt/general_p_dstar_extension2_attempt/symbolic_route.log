@@ -1,5 +1,0 @@
-p=21 b=2: cross-validate OK
-p=21 b=3: cross-validate OK
-p=25 b=2: cross-validate OK
-p=25 b=3: cross-validate OK
-symbolic_route.py: OK

@@ -1,6 +1,0 @@
-[item10] piloto 1e11: 7.71s/intervalo -> projecao M=100: 771s -> PULAR 1e11
-  T=1e+05: M=300 mean(M*)=2.0882 sd=0.4388 se=0.0253 vies_grade=+0.0003 | loglogT=2.4435 logloglogT=0.8934 | 3s
-  T=1e+07: M=300 mean(M*)=2.3353 sd=0.4856 se=0.0280 vies_grade=+0.0021 | loglogT=2.7799 logloglogT=1.0224 | 36s
-  T=1e+09: M=300 mean(M*)=2.5993 sd=0.5572 se=0.0322 vies_grade=+0.0011 | loglogT=3.0313 logloglogT=1.1090 | 286s
-[item10] slope = -0.408 +- 0.184 (FHK: -0.75, REM/iid: -0.25) | amplitude logloglogT = 0.216
-[item10] salvo item10_fhk_result.json

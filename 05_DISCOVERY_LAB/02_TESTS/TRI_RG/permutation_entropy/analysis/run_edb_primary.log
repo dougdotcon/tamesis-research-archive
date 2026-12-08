@@ -1,5 +1,0 @@
-[edb/primary] n_pre_raw=214719 n_post_raw=40340
-[edb/primary] DONE in 33.1s -> /home/user/TamesisTheoryCompleteResearchArchive/05_DISCOVERY_LAB/02_TESTS/TRI_RG/permutation_entropy/analysis/result_edb_primary.json
-[edb/primary] status=ok
-[edb/primary] PCI_pre=13.50564464028139 PCI_post=13.057046797254898 delta_PCI=-0.4485978430264925 p_PCI=0.275
-[edb/primary] MCI_pre=0.6224745687768547 MCI_post=1.1568365697029162 delta_MCI=0.5343620009260615 p_MCI=0.325

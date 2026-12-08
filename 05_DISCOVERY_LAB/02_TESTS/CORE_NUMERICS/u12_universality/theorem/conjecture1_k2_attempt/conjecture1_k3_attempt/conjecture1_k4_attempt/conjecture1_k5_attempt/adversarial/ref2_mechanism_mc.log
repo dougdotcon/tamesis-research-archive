@@ -1,8 +1,0 @@
-n=  25 trials= 200000 seed=20260861100: mismatches=0  collisions=69365  fixed_points=36937  cells_hit_so_far=7776/7776
-n= 150 trials=  60000 seed=20260861101: mismatches=0  collisions=3867  fixed_points=2046  cells_hit_so_far=7776/7776
-n=  12 trials=  40000 seed=20260861102: mismatches=0  collisions=24844  fixed_points=14088  cells_hit_so_far=7776/7776
-
-TOTAL: 0 mismatches / 300000 trials, all cells hit = 7776/7776
-wall time: 31.1s
-
-OVERALL: ALL PASS (0 mismatches)

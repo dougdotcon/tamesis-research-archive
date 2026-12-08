@@ -1,7 +1,0 @@
-evidence_id: tamesis_contract_freeze
-evidence_type: computational_reproduction
-claim: "Tamesis M_c v1.0 executable freeze passes independent audit"
-result: "protocol, hash, mutation, clean reproduction and provenance checks recorded"
-uncertainty: {value: null, unit: dimensionless, status: software_scope_only}
-source: {type: primary, path: "01_TAMESIS_CORE/02_Experimental_Validation/Quantum_Classical_Transition/tamesis_mc_v1/reports/V1_0_FREEZE_INDEPENDENT_VERIFICATION.md"}
-provenance: {source_type: internal_artifact, hash: "see canonical sidecar and manifest"}

@@ -1,6 +1,0 @@
---- referee fast-route mu_(2l)(N), l=1..20, built in 0.014s ---
-degree check: deg_N mu_(2l) == l for every l=1..20: OK
-mu_2(N)  = [Fraction(0, 1), Fraction(1, 4)]  (expect [0, 1/4]  i.e. N/4)
-mu_4(N)  = [Fraction(0, 1), Fraction(-1, 8), Fraction(3, 16)]  (expect N(3N-2)/16 = [0, -1/8, 3/16])
-direct-binomial-summation cross-check, l=1..20, N in 0..40 + {101,250,431,631}: 900 checks, fails=0
-ALL REFEREE MOMENT CHECKS PASSED

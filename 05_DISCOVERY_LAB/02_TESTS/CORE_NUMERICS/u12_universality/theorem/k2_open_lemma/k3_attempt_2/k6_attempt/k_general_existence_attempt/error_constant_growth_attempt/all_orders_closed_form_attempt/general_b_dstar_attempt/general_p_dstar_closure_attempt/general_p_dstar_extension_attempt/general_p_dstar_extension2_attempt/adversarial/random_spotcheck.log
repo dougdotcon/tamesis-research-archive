@@ -1,3 +1,0 @@
-[beyond-main-sweep p in 21..40] seed=20260871000 n=300 p in [21,40] r<= 300 b<= 40: 300 checks, 0 fails, 9.1s
-[reduced-scale-region p in 41..60] seed=20260871000 n=200 p in [41,60] r<= 100 b<= 20: 200 checks, 0 fails, 18.7s
-TOTAL random_spotcheck: 500 checks, 0 fails

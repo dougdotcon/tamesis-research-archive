@@ -1,6 +1,0 @@
-psi_n^(1)  (my ladder) = (4*n + 1)/(6*n)   target (ATTEMPT.md SS3) = 2/3 + 1/(6*n)   MATCH = True
-psi_n^(1),R (my ladder) = (n + 1)/(2*n)   target (ATTEMPT.md SS3) = 1/2 + 1/(2*n)   MATCH = True
-psi_n^(2)  (my ladder) = (8*n**2 + 4*n + 1)/(15*n**2)   target (ATTEMPT.md SS4.4) = 8/15 + 4/(15*n) + 1/(15*n**2)   MATCH = True
-psi_n^(2),R (my ladder) = (5*n**2 + 7*n + 2)/(12*n**2)   target (ATTEMPT.md SS6) = (n + 1)*(5*n + 2)/(12*n**2)   MATCH = True
-phi_n^(1) via Lemma A = 2/3 + 1/(3*n**2)   target (THEOREM.md Prop.4) = 2/3 + 1/(3*n**2)   MATCH = True
-phi_n^(2) via Lemma A = (16*n**3 + n**2 + 21*n + 6)/(30*n**3)   target (ATTEMPT.md SS6) = 8/15 + 1/(30*n) + 7/(10*n**2) + 1/(5*n**3)   MATCH = True

@@ -1,5 +1,0 @@
-phi_U(c) = 0.028025
-
-bin (24576,32768]  n_instances_contributing=718  phat(instance-avg)=0.02672+-0.00060 (cluster SEM)  dev%=-4.64  z=-2.16
-bin (49152,57344]  n_instances_contributing=453  phat(instance-avg)=0.02637+-0.00070 (cluster SEM)  dev%=-5.91  z=-2.35
-bin (57344,65536]  n_instances_contributing=424  phat(instance-avg)=0.02747+-0.00068 (cluster SEM)  dev%=-1.97  z=-0.82

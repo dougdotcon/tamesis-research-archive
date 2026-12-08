@@ -1,2 +1,0 @@
-n=10: total=362880000 time=1000.05s P_nn2=134/375 (0.357333) P_nn2_same=67/375 (0.178667) psi2(marg)=841/1500 (0.560667)
-       P(same|both) = 1/2 (0.500000)  [Theorem J predicts EXACTLY 1/2]

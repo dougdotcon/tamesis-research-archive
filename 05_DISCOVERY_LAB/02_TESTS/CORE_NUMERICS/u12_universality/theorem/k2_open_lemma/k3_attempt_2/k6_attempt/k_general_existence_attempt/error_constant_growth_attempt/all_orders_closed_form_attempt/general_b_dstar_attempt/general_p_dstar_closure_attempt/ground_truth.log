@@ -1,9 +1,0 @@
-=== ground_truth.py: sanity checks against PROVED calibration formulas ===
-p=1,b=0 vs r/4*varphi_r: r=0..59, fails=0
-p=2,b=0 vs r(3r+1)/32*varphi_r - r/12: r=0..59, fails=0
-p=1,b=1 vs PROVED formula: r=0..79, fails=0
-p=2,b=1 vs PROVED formula: r=0..79, fails=0
-p=3,b=1 vs PROVED formula: r=0..79, fails=0
-p=4,b=1 vs PROVED formula: r=0..79, fails=0
-r<p vanishing: 360 checks, fails=0
-=== all ground_truth.py sanity checks done ===

@@ -1,9 +1,0 @@
-N=2000000
---- exact targets for Unif(density=2) on T={m1,m2>0,m1+m2<1} ---
-target E[m1]=E[m2]=0.333333, E[m1^2]=E[m2^2]=0.166667, E[m1*m2]=0.083333
-MC E[m1]=0.333082 (z=-1.51 ), E[m2]=0.333494 (z=+0.97 )
-MC E[m1*m2]=0.083281 (z=-1.15)
-MC E[m1^2]=0.166518 (z=-1.06)
-Exchangeability check (2-sample KS, m1 vs m2): D=0.00127 p=0.0792
-Marginal L=m1+m2 KS vs CDF ell^2: D=0.00048 p=0.7504
-saved /tmp/claude-0/-home-user-TamesisTheoryCompleteResearchArchive/e9ab1ff0-e9f9-5b73-816d-aec417acf7b1/scratchpad/r3_step_a_mc.json

@@ -1,6 +1,0 @@
-  beta  alpha_hat  alpha_theory     diff
-  0.25     0.7951        0.8000  -0.0049
-  0.50     0.6692        0.6667   0.0026
-  0.75     0.5701        0.5714  -0.0013
-  0.90     0.5228        0.5263  -0.0035
-Saved tail_fit_results.json

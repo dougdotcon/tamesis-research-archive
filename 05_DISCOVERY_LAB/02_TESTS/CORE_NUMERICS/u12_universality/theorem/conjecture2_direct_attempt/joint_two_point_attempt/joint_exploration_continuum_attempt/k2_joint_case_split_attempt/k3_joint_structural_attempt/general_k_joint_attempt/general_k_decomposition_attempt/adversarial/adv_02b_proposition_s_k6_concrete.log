@@ -1,9 +1,0 @@
-==============================================================================
-Proposition S vs raw (K+1)^K enumeration, CONCRETE generic rational
-weights, exact Fraction arithmetic, K=6,7,8 -- extending beyond the
-front's own claimed concrete-weight reach of K=6,7
-==============================================================================
-[K=6] K=6: (K+1)^K=117649 raw configs, weights=[Fraction(3, 37), Fraction(5, 41), Fraction(2, 43), Fraction(7, 53), Fraction(1, 59), Fraction(4, 61)], pD=6667472137/12442617557, sum-to-1 OK, Proposition S match over all 64 subsets: ALL OK
-[K=7] K=7: (K+1)^K=2097152 raw configs, weights=[Fraction(2, 31), Fraction(3, 37), Fraction(1, 41), Fraction(5, 43), Fraction(2, 47), Fraction(3, 53), Fraction(1, 59)], pD=177611850892/297194980009, sum-to-1 OK, Proposition S match over all 128 subsets: ALL OK
-
-OVERALL: ALL PASS

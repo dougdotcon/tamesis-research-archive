@@ -1,6 +1,0 @@
-model,target_regime_1_4K,independence,readout_perturbation,status
-T1_NV_ODMR,extrapolated,conditional,must be measured,candidate
-T2_NV_all_optical,unsupported,conditional,unknown,blocked
-T3_COM_proxy,model_dependent,not_independent,low,confounded
-T4_thermal_emission,unsupported,conditional,low,blocked
-T5_thermal_image,unsupported,unknown,unknown,proposal

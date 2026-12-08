@@ -1,5 +1,0 @@
-[vitaldb/primary] n_pre_raw=253825 n_post_raw=1217103
-[vitaldb/primary] DONE in 112.8s -> /home/user/TamesisTheoryCompleteResearchArchive/05_DISCOVERY_LAB/02_TESTS/TRI_RG/permutation_entropy/analysis/result_vitaldb_primary.json
-[vitaldb/primary] status=ok
-[vitaldb/primary] PCI_pre=13.879823488927325 PCI_post=13.878179365281182 delta_PCI=-0.0016441236461428588 p_PCI=0.97
-[vitaldb/primary] MCI_pre=0.1559584139658345 MCI_post=0.15751219581357853 delta_MCI=0.001553781847744018 p_MCI=0.99

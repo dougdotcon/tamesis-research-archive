@@ -1,9 +1,0 @@
-  fetching https://physionet.org/files/chbmit/1.0.0/chb01/chb01-summary.txt
-    5355 bytes
-  chb01-summary.txt confirms seizure window [2996s,3036s] for chb01_03.edf
-  fetching https://physionet.org/files/chbmit/1.0.0/chb01/chb01_03.edf
-    42399744 bytes
-  fs=256.0Hz  n_samples X=921600 Y=921600  duration=3600.0s
-PRE primary n=766976 (2996.0s)  POST primary n=154624 (604.0s)
-PRE robust n=383488 (1498.0s)  POST robust n=77312 (302.0s)
-Wrote chbmit_segments_meta.json

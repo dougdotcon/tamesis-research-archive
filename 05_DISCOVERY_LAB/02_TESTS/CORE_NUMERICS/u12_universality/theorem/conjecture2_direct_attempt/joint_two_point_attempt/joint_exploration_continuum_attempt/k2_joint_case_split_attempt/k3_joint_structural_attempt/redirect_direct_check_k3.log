@@ -1,8 +1,0 @@
-n=10, L=(3, 2, 2), O=3
-  query=(None,None): direct=1  reduced=1  match=True
-  query=(None,(0, 1)): direct=37/250  reduced=37/250  match=True
-  query=((0, 1),(0, 2)): direct=37/250  reduced=37/250  match=True
-  query=((0, 1),(1, 1)): direct=7/250  reduced=7/250  match=True
-  query=((1, 1),(2, 1)): direct=4/125  reduced=4/125  match=True
-  query=((0, 2),(2, 1)): direct=7/125  reduced=7/125  match=True
-ALL MATCH

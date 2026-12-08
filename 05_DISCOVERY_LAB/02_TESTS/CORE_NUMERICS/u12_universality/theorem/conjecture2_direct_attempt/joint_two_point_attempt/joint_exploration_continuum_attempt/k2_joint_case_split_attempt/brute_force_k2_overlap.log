@@ -1,4 +1,0 @@
-n=4: total_configs=2304 P_n^(2)(both) [overlap-allowed] = 49/144 (0.340278)  vs this front's P_nn(n,2) [disjoint] = 19/48 (0.395833)
-n=5: total_configs=30000 P_n^(2)(both) [overlap-allowed] = 33/100 (0.330000)  vs this front's P_nn(n,2) [disjoint] = 287/750 (0.382667)
-n=6: total_configs=388800 P_n^(2)(both) [overlap-allowed] = 44/135 (0.325926)  vs this front's P_nn(n,2) [disjoint] = 101/270 (0.374074)
-n=7: total_configs=5186160 P_n^(2)(both) [overlap-allowed] = 143/441 (0.324263)  vs this front's P_nn(n,2) [disjoint] = 541/1470 (0.368027)

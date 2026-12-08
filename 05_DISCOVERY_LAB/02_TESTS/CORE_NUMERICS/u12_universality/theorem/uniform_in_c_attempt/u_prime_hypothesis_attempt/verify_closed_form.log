@@ -1,7 +1,0 @@
-=== T3: closed form vs chain.py, exact, K=0..9, n=K+1..K+30 ===
-T3 closed-form match: 300/300
-T3 monotonicity violations: 0, negativity violations: 0
-T3 RESULT: PASS
-
-=== T4: M_K = Q(K+1)-(K+1)phi_K, exact, K=0..40 (via chain.py, independent of closed form) ===
-T4 RESULT: 41/41 exact matches; PASS

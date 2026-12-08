@@ -1,9 +1,0 @@
-nodes:
-  - id: hodge-locus
-    status: KNOWN_RESULT_TO_AUDIT
-  - id: cycle-surjectivity
-    status: OPEN
-edges:
-  - from: hodge-locus
-    to: cycle-surjectivity
-    relation: "not_an_automatic_implication"

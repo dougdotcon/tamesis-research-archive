@@ -1,9 +1,0 @@
-requirement,current,derivation,parameters,sensitivity,status
-timestamp_resolution,1 ns,inherited_from_previous_protocol,association budget,sets event matching,not_metrologically_derived
-shot_association_error,10 us,derived_from_bandwidth,10 kHz shot stream,misassignment probability,provisional
-latency,5 us,engineering_assumption,trigger pipeline unspecified,phase/telemetry alignment,unsupported
-clock_drift,1 us/h,engineering_assumption,no clock transfer measurement,long-block drift,unsupported
-pressure_accuracy,1%,derived_from_error_budget,Gamma_gas transfer sensitivity,FPR near crossover,simulation_provisional
-thermal_accuracy,0.5 K,illustrative_placeholder,internal T not calibrated,O12 false threshold,not_established
-mass_resolution,0.5%,derived_from_error_budget,0.95/1.00/1.05 Mc separation,threshold smearing,simulation_provisional
-trajectory_resolution,1%,engineering_assumption,Delta x transfer unspecified,phase coupling,unsupported

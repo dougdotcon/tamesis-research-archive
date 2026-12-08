@@ -1,9 +1,0 @@
-Total (n,m) pairs checked: 44
-Mismatches found: 8
-Mismatch list: [(1, 0), (2, 0), (3, 0), (4, 0), (5, 0), (6, 0), (7, 0), (8, 0)]
-All mismatches at m=0? True
-Number of m=0 rows total (n=1..8): 8
-
-EXACTLY REPRODUCES the target's self-caught-bug description:
-8 mismatches, all and only at m=0, n=1..8 -- matches ATTEMPT.md
-Sec.6 item 1's account precisely.

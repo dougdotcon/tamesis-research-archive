@@ -1,5 +1,0 @@
-Total (L, dest, pos) configurations checked: 45424
-Configs with a genuine extra (non-pred) incoming edge into a cyclic arc: 29280
-Mismatches between Lemma 4's prediction and direct simulation: 0
-
-LEMMA4_POSITION_LEVEL_OK: True

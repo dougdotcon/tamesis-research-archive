@@ -1,5 +1,0 @@
-n=3: distinct count-values over all (ell1,ell2) pairs = [1]  (uniform iff single value)  missing_pairs=[]
-n=4: distinct count-values over all (ell1,ell2) pairs = [2]  (uniform iff single value)  missing_pairs=[]
-n=5: distinct count-values over all (ell1,ell2) pairs = [6]  (uniform iff single value)  missing_pairs=[]
-n=6: distinct count-values over all (ell1,ell2) pairs = [24]  (uniform iff single value)  missing_pairs=[]
-n=7: distinct count-values over all (ell1,ell2) pairs = [120]  (uniform iff single value)  missing_pairs=[]

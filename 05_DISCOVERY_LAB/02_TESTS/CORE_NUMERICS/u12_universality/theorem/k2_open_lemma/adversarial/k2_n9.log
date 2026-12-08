@@ -1,6 +1,0 @@
-n=9 K=2  instances=29393280  elapsed=84.12s
-  psi_n^(2)   = 137/243  = 0.5637860082
-  psi_n^(2),R = 235/486  = 0.4835390947
-  phi_n^(2)   = 398/729  = 0.5459533608
-  LemmaA predicts phi = 398/729  ==  computed phi ? True
-Wrote ref_bruteforce_K2_n9-9.json

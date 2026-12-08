@@ -1,3 +1,0 @@
-p=5: r=0..200, b=0..30: 6206 checks, 0 mismatches, 25 skipped (degenerate near-origin pole zone), 17.9s
-p=6: r=0..200, b=0..30: 6195 checks, 0 mismatches, 36 skipped (degenerate near-origin pole zone), 19.5s
-TOTAL: 12401 checks, 0 mismatches

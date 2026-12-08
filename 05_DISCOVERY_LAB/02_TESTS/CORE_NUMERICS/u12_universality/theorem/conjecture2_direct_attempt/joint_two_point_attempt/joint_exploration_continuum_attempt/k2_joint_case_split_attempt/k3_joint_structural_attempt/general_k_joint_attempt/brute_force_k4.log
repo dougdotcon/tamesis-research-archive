@@ -1,3 +1,0 @@
-n=6: configs=933120, both_cyclic=240768, P_nn(6,4)=209/810 = 0.2580246914, elapsed=0.7s
-n=7: configs=12101040, both_cyclic=3008400, P_nn(7,4)=12535/50421 = 0.2486067313, elapsed=10.6s
-n=8: configs=165150720, both_cyclic=39934464, P_nn(8,4)=25999/107520 = 0.2418061756, elapsed=128.0s

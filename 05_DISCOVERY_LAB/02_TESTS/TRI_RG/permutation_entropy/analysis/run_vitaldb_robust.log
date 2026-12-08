@@ -1,5 +1,0 @@
-[vitaldb/robust] n_pre_raw=126913 n_post_raw=608551
-[vitaldb/robust] DONE in 149.0s -> /home/user/TamesisTheoryCompleteResearchArchive/05_DISCOVERY_LAB/02_TESTS/TRI_RG/permutation_entropy/analysis/result_vitaldb_robust.json
-[vitaldb/robust] status=ok
-[vitaldb/robust] PCI_pre=13.79696707240403 PCI_post=13.7992255714747 delta_PCI=0.002258499070670439 p_PCI=0.995
-[vitaldb/robust] MCI_pre=0.2596265622755483 MCI_post=0.25891780964533645 delta_MCI=-0.0007087526302118619 p_MCI=1.0

@@ -1,9 +1,0 @@
-=== e03_oscillation_bound_check :: c=100, K=220, dps=210 ===
-observed max(|Phi|,|Psi|) over tested domain = 0.1101674988
-Kconst used (2x observed max, per the derivation's |f|<=(g2-g1)(M_Phi+M_Psi) bound) = 0.2203349976
-
-g1=0.06 g2=0.1: sup_s|Psi(s,g2)-Psi(s,g1)| = 0.00012453264902   bound RHS = 0.0725367328918   ratio(LHS/RHS) = 0.0017168219   OK
-g1=0.06 g2=0.18: sup_s|Psi(s,g2)-Psi(s,g1)| = 0.000126124458452   bound RHS = 0.217610198675   ratio(LHS/RHS) = 0.00057958891   OK
-g1=0.06 g2=0.3: sup_s|Psi(s,g2)-Psi(s,g1)| = 0.000126124771127   bound RHS = 0.435220397351   ratio(LHS/RHS) = 0.00028979517   OK
-
-VERDICT: bound holds at every tested (s,g1,g2) -- consistent with the derivation (Sec 3.2).

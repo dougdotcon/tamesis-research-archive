@@ -1,6 +1,0 @@
-n=4: total_configs=384 P_nn(n,2)=19/48 (0.395833)  psi_n^(2)=29/48 (0.604167) vs THEOREM.md 29/48 [OK]
-n=5: total_configs=3000 P_nn(n,2)=287/750 (0.382667)  psi_n^(2)=221/375 (0.589333) vs THEOREM.md 221/375 [OK]
-n=6: total_configs=25920 P_nn(n,2)=101/270 (0.374074)  psi_n^(2)=313/540 (0.579630) vs THEOREM.md 313/540 [OK]
-n=7: total_configs=246960 P_nn(n,2)=541/1470 (0.368027)  psi_n^(2)=421/735 (0.572789) vs THEOREM.md 421/735 [OK]
-n=8: total_configs=2580480 P_nn(n,2)=349/960 (0.363542)  psi_n^(2)=109/192 (0.567708) vs THEOREM.md 109/192 [OK]
-n=9: total_configs=29393280 P_nn(n,2)=175/486 (0.360082)  psi_n^(2)=137/243 (0.563786) vs THEOREM.md 137/243 [OK]

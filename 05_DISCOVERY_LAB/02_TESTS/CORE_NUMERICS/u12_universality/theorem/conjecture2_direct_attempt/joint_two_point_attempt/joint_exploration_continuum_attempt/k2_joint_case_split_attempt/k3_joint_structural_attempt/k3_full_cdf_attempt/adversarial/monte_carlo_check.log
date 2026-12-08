@@ -1,9 +1,0 @@
-     n   trials      k    D3 pred     MC est     s.e.       z
-   300    60000     75   0.177885   0.178217  0.00156    0.21
-   300    60000    150   0.580452   0.580133  0.00201   -0.16
-   300    60000    225   0.917522   0.917517  0.00112   -0.00
-  1000    20000    250   0.176585   0.174300  0.00270   -0.85
-  1000    20000    500   0.578827   0.586500  0.00349    2.20
-  1000    20000    750   0.916643   0.914100  0.00195   -1.30
-
-All Monte Carlo cells within 4 s.e. of the Proposicao D3 prediction -- consistent triangulation (own reserved seeds 20260921001-20260921006), not itself proof (the exact brute-force and reduced-model checks in this directory are the actual evidence).

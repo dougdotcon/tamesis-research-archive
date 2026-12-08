@@ -1,9 +1,0 @@
-sweep p=1 r<= 150 b<= 25 : 3926 checks, 0 failures
-  (elapsed 8.0s)
-sweep p=2 r<= 150 b<= 25 : 3926 checks, 0 failures
-  (elapsed 12.9s)
-sweep p=3 r<= 150 b<= 25 : 3926 checks, 0 failures
-  (elapsed 17.7s)
-sweep p=4 r<= 150 b<= 25 : 3926 checks, 0 failures
-  (elapsed 30.2s)
-TOTAL: 15704 checks, 0 failures

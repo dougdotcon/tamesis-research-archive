@@ -1,7 +1,0 @@
-pointer-doubling counter self-test vs naive oracle (200 random functional graphs): OK
-
-n= 10000, trials=4000: KS D=0.01011 p=0.8040   mean(M4/n)=0.406888+/-0.002984 vs 128/315=0.406349 (z=+0.18)
-n= 20000, trials=2000: KS D=0.01684 p=0.6156   mean(M4/n)=0.401919+/-0.004158 vs 128/315=0.406349 (z=-1.07)
-n= 40000, trials=1200: KS D=0.01401 p=0.9700   mean(M4/n)=0.405662+/-0.005301 vs 128/315=0.406349 (z=-0.13)
-
-results written to indep_full_discrete_mc_k4_results.json

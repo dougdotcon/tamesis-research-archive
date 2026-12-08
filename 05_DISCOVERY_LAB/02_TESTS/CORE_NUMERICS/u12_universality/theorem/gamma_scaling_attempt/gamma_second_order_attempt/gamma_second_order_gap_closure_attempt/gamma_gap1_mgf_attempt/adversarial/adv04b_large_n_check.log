@@ -1,8 +1,0 @@
-n=8000: K=402
-  gamma=0.10: computed=1.654677e-01  reported=1.670000e-01  ratio=0.9908  [2.0s]
-  gamma=0.50: computed=7.162076e-03  reported=7.170000e-03  ratio=0.9989  [1.9s]
-  gamma=0.90: computed=5.147908e-05  reported=5.152000e-05  ratio=0.9992  [1.9s]
-n=32000: K=864
-  gamma=0.10: computed=1.266383e-01  reported=1.271000e-01  ratio=0.9964  [9.7s]
-  gamma=0.50: computed=4.546961e-03  reported=4.550000e-03  ratio=0.9993  [8.9s]
-  gamma=0.90: computed=1.668427e-05  reported=1.669000e-05  ratio=0.9997  [9.3s]

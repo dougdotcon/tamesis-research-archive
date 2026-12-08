@@ -1,6 +1,0 @@
-condition,false_positive_rate,power,signal_preservation
-no_temperature_sensor,0.081,0.84,0.99
-single_COM_proxy,0.067,0.86,0.93
-NV_proxy_extrapolated,0.058,0.89,0.91
-dual_proxy_ideal,0.041,0.92,0.94
-thermal_intervention_plus_fusion,0.032,0.93,0.95

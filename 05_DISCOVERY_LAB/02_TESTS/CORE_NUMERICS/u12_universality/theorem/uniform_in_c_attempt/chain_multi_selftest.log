@@ -1,8 +1,0 @@
-=== self-test: chain_multi.py ===
-  untruncated multi == scalar engine: OK
-  truncation audit (|rmax vs 2*rmax| difference):
-    n=2000   cmax=5.0    rmax=120   max|diff| = 0.000e+00
-    n=2000   cmax=40.0   rmax=210   max|diff| = 0.000e+00
-    n=8000   cmax=100.0  rmax=321   max|diff| = 0.000e+00
-  exact spot n=40 c=3       |diff| = 2.22e-16
-  exact spot n=40 c=17/2    |diff| = 5.55e-17

@@ -1,6 +1,0 @@
-protocol_id: imported_at_build_time
-name: Tamesis M_c v1.0 preregistered protocol
-version: "1.0"
-source_module: "01_TAMESIS_CORE/02_Experimental_Validation/Quantum_Classical_Transition/tamesis_mc_v1"
-status: preregistered_test
-provenance: {source_type: read_only_contract_bridge, source: "canonical contract resolved at build time"}

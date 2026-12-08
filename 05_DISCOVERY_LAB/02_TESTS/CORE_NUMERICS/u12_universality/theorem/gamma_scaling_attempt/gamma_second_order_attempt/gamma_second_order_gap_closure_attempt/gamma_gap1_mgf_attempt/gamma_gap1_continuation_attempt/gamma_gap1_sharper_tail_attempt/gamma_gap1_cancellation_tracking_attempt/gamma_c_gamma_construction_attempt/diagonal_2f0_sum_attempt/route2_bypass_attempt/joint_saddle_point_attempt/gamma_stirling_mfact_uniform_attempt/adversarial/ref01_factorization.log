@@ -1,5 +1,0 @@
-Symbolic difference term_m/I - F_claim: 0
-CONFIRMED: exact algebraic identity holds symbolically (independent re-derivation).
-200 independent random exact-Fraction (n,m,gamma) triples (disjoint grid from the front's own, seeded deterministically):
-  max |term_m/I - F| = 0
-CONFIRMED exactly: 0 mismatches. F(n,m,gamma) factorization independently reproduced.

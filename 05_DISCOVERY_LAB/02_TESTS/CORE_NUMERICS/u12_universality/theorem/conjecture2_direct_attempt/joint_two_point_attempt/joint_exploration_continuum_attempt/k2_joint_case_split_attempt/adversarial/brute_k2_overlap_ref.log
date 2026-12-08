@@ -1,4 +1,0 @@
-n=4: total=2304 time=0.00s P_n^(2)(both) [overlap-allowed] = 49/144 (0.340278)
-n=5: total=30000 time=0.06s P_n^(2)(both) [overlap-allowed] = 33/100 (0.330000)
-n=6: total=388800 time=0.80s P_n^(2)(both) [overlap-allowed] = 44/135 (0.325926)
-n=7: total=5186160 time=11.25s P_n^(2)(both) [overlap-allowed] = 143/441 (0.324263)

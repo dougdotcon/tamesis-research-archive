@@ -1,4 +1,0 @@
-n=3: disjoint-source P_nn(n,1)=5/9 vs predicted(1/2+1/6n)=5/9 [OK]   overlap-allowed P_n^(1)(both)=13/27 vs PropK1=13/27 [OK]
-n=4: disjoint-source P_nn(n,1)=13/24 vs predicted(1/2+1/6n)=13/24 [OK]   overlap-allowed P_n^(1)(both)=23/48 vs PropK1=23/48 [OK]
-n=5: disjoint-source P_nn(n,1)=8/15 vs predicted(1/2+1/6n)=8/15 [OK]   overlap-allowed P_n^(1)(both)=12/25 vs PropK1=12/25 [OK]
-n=6: disjoint-source P_nn(n,1)=19/36 vs predicted(1/2+1/6n)=19/36 [OK]   overlap-allowed P_n^(1)(both)=13/27 vs PropK1=13/27 [OK]

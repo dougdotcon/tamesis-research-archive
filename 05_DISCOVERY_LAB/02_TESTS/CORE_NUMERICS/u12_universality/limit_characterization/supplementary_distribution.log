@@ -1,5 +1,0 @@
-[SUP] K=1: KS D=0.00271 p=0.4551 (N=100000)
-[SUP] K=2: KS D=0.00210 p=0.7699 (N=100000)
-[SUP] K=3: KS D=0.00293 p=0.3568 (N=100000)
-[SUP] annealed c=1: atom_MC=0.36838 vs e^-1=0.36788 (z=+0.33); continuous KS D=0.00441 p=0.1708 (n=63162)
-saved supplementary_distribution.json

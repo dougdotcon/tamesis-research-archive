@@ -1,4 +1,0 @@
-random_spotcheck: seed=20260870000, n_samples=400, p in (21, 60), r in (0, 400), b in (0, 60)
-  distinct (p,b) Assembler builds: 364
-  400 checks, 0 fails, 291.5s
-random_spotcheck: OK

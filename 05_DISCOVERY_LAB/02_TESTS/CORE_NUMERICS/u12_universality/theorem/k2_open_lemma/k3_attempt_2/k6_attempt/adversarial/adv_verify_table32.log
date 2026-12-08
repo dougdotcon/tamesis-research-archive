@@ -1,9 +1,0 @@
-r=1: G_r(1,0)=1/6  r*phi_r/4=1/6  match=True  doc_table_value=1/6  matches_document=True
-r=2: G_r(1,0)=4/15  r*phi_r/4=4/15  match=True  doc_table_value=4/15  matches_document=True
-r=3: G_r(1,0)=12/35  r*phi_r/4=12/35  match=True  doc_table_value=12/35  matches_document=True
-r=4: G_r(1,0)=128/315  r*phi_r/4=128/315  match=True  doc_table_value=128/315  matches_document=True
-r=5: G_r(1,0)=320/693  r*phi_r/4=320/693  match=True  doc_table_value=320/693  matches_document=True
-r=6: G_r(1,0)=512/1001  r*phi_r/4=512/1001  match=True  doc_table_value=512/1001  matches_document=True
-r=7: G_r(1,0)=3584/6435  r*phi_r/4=3584/6435  match=True  doc_table_value=3584/6435  matches_document=True
-r=8: G_r(1,0)=65536/109395  r*phi_r/4=65536/109395  match=True  doc_table_value=65536/109395  matches_document=True
-ALL 8 ENTRIES OF SEC.3.2's TABLE INDEPENDENTLY CONFIRMED: True

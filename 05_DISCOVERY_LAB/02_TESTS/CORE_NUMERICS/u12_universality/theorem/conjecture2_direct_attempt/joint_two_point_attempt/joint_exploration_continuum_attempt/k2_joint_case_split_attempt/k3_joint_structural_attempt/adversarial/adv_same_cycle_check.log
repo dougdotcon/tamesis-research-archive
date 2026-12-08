@@ -1,3 +1,0 @@
-n=6: P(both cyclic)=3/10  P(both, same cycle)=3/20  ratio same/both=1/2  (elapsed 0.08s)
-n=7: P(both cyclic)=7017/24010  P(both, same cycle)=7017/48020  ratio same/both=1/2  (elapsed 0.97s)
-n=8: P(both cyclic)=10271/35840  P(both, same cycle)=10271/71680  ratio same/both=1/2  (elapsed 12.06s)

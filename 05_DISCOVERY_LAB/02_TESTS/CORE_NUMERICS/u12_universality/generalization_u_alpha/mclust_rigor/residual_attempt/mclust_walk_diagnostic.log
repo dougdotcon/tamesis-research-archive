@@ -1,7 +1,0 @@
-# mclust_walk_diagnostic | started 2026-08-22T16:03:42Z
-n=65536 b=100 c=400.0 rho=0.4579 | phi_hat=0.03367+-0.00233 (cyc=202 kill=5798 trunc=0 / 6000) | wall=13.0s
-n=65536 b=50 c=400.0 rho=0.2637 | phi_hat=0.03950+-0.00251 (cyc=237 kill=5763 trunc=0 / 6000) | wall=28.3s
-n=65536 b=200 c=150.0 rho=0.3676 | phi_hat=0.05717+-0.00300 (cyc=343 kill=5657 trunc=0 / 6000) | wall=50.0s
-n=32768 b=8 c=160.0 rho=0.0384 | phi_hat=0.06817+-0.00325 (cyc=409 kill=5591 trunc=0 / 6000) | wall=62.9s
-# total wall time: 62.9 s
-# saved mclust_walk_diagnostic_results.json

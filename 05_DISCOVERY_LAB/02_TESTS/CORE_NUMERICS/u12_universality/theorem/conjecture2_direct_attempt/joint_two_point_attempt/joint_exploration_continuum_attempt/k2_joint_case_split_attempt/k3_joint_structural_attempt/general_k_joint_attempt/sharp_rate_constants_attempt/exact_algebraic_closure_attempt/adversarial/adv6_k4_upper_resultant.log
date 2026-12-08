@@ -1,9 +1,0 @@
-deg_x F1: 7
-deg_x F2: 8
-R(n,m) computed in 0.62s
-R degree in n: 82  degree in m: 7
-S(n) computed in 0.34s, degree in n: 324
-factor_list(S,n) in 6.57s; content=-18446744073709551616
-  factor deg=1 mult=100: n
-  factor deg=2 mult=4: 6*n**2 - 11*n + 6
-  factor deg=216 mult=1: 26503959673245268805725609318322957452444000611270400492711472117700236289570027826521556647936*n**216 - 366876737378418

@@ -1,6 +1,0 @@
-n=8 K=3  instances=20643840  elapsed=57.96s
-  psi_n^(3)   = 18023/35840  = 0.5028738839
-  psi_n^(3),R = 465/1024  = 0.4541015625
-  phi_n^(3)   = 6947/14336  = 0.4845842634
-  LemmaA predicts phi = 6947/14336  ==  computed phi ? True
-Wrote ref_bruteforce_K3_n8-8.json

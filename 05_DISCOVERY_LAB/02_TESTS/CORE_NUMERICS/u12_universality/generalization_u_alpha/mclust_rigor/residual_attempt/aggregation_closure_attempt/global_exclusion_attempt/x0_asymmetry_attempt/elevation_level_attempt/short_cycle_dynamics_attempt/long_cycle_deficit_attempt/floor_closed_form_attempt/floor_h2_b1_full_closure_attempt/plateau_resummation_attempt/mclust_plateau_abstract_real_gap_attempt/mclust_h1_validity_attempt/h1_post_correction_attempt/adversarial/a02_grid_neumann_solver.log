@@ -1,5 +1,0 @@
-=== Sanity: single run, c=100, h=0.1, small n_max ===
-  y=0.2: Phi^(0..6) = [np.float64(0.1353), np.float64(0.2184), np.float64(0.2224), np.float64(0.2225), np.float64(0.2225), np.float64(0.2225), np.float64(0.2225)]
-  y=0.5: Phi^(0..6) = [np.float64(0.0067), np.float64(0.1118), np.float64(0.1335), np.float64(0.1352), np.float64(0.1353), np.float64(0.1353), np.float64(0.1353)]
-  y=1.0: Phi^(0..6) = [np.float64(0.0), np.float64(0.0809), np.float64(0.1255), np.float64(0.1343), np.float64(0.1352), np.float64(0.1352), np.float64(0.1352)]
-done.

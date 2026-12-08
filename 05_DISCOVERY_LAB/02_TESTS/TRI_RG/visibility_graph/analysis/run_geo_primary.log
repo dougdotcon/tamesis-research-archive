@@ -1,4 +1,0 @@
-[geo/primary] n_pre_raw=21657 n_post_raw=27879
-[geo/primary] DONE in 1603.0s -> /home/user/TamesisTheoryCompleteResearchArchive/05_DISCOVERY_LAB/02_TESTS/TRI_RG/visibility_graph/analysis/result_geo_primary.json
-[geo/primary] d_B_pre=None d_B_post=None p_d_B=None status_pre=insufficient_scales status_post=insufficient_scales
-[geo/primary] C_pre=0.7093813626670235 C_post=0.7077654747696674 delta_C=-0.0016158878973560054 p_C=0.78

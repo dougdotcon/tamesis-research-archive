@@ -1,4 +1,0 @@
-[hydro/robust] n_pre_raw=167145 n_post_raw=156531
-[hydro/robust] DONE in 1760.7s -> /home/user/TamesisTheoryCompleteResearchArchive/05_DISCOVERY_LAB/02_TESTS/TRI_RG/visibility_graph/analysis/result_hydro_robust.json
-[hydro/robust] d_B_pre=None d_B_post=None p_d_B=None status_pre=insufficient_scales status_post=insufficient_scales
-[hydro/robust] C_pre=0.8064072476676211 C_post=0.8082089366672806 delta_C=0.0018016889996594898 p_C=0.855

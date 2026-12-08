@@ -1,6 +1,0 @@
-(1) Q_p(-1)=0 for p=1..60: 60 checks, 0 fails
-(2) degree bound k=1..45, b in (0, 1, 3, 7, 30): 225 checks, 0 fails
-(3) Strip_p(r,1) vanishing (E_p(0)=Q_p(-1)) p=21..40: 20 checks, 0 fails
-(4) r<p region forced to zero by the FULL formula (not a shortcut), p in (21, 25, 30, 35, 40), b in (0, 1, 2, 5): 604 checks, 0 fails
-(5) p=41..60 deterministic targeted spot-check: 500 checks, 0 fails, 13.6s
-TOTAL extra_checks: 1409 checks, 0 fails

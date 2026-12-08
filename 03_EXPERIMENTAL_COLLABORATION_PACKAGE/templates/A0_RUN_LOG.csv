@@ -1,2 +1,0 @@
-run_id,date,particle_id,instrument_id,calibration_id,operator,raw_dark_id,raw_background_id,raw_spectrum_ids,power_sweep_id,stability_series_id,field_or_strain_series_id,quality_flags,a0_decision,raw_hash,notes
-A0-001,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,inconclusive,unknown,not_started

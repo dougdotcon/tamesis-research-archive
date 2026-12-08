@@ -1,6 +1,0 @@
-Cross-checking ATTEMPT.md Section 2's claimed ratio values at n=3000:
-  claimed: alpha=0.15 -> ratio ~ 0.9999642
-  claimed: alpha=0.65 -> ratio ~ 1.0130
-
-alpha=0.15 n=3000 c=3.3232896 ratio(independent)=0.9999641627
-alpha=0.65 n=3000 c=182.02407 ratio(independent)=1.013041391

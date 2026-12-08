@@ -1,7 +1,0 @@
-K | n | trials | P(both cyc) hat | se | z vs 1/(K+1) | P(same) hat | se | z vs 1/(2(K+1))
-K=4 n=200 trials=200000: P(both)=0.20150 se=0.00090 z=+1.67 (target 0.20000) | P(same)=0.10106 se=0.00067 z=+1.57 (target 0.10000)
-K=4 n=2000 trials=30000: P(both)=0.19840 se=0.00230 z=-0.69 (target 0.20000) | P(same)=0.10117 se=0.00174 z=+0.67 (target 0.10000)
-K=4 n=5000 trials=10000: P(both)=0.20400 se=0.00403 z=+0.99 (target 0.20000) | P(same)=0.10410 se=0.00305 z=+1.34 (target 0.10000)
-K=5 n=200 trials=200000: P(both)=0.16719 se=0.00083 z=+0.62 (target 0.16667) | P(same)=0.08381 se=0.00062 z=+0.76 (target 0.08333)
-K=5 n=2000 trials=30000: P(both)=0.16850 se=0.00216 z=+0.85 (target 0.16667) | P(same)=0.08497 se=0.00161 z=+1.01 (target 0.08333)
-K=6 n=200 trials=200000: P(both)=0.14505 se=0.00079 z=+2.78 (target 0.14286) | P(same)=0.07265 se=0.00058 z=+2.10 (target 0.07143)

@@ -1,8 +1,0 @@
-[item5] grade: 560001 pontos em [2000.0, 30000.0], passo 0.05
-[item5] avaliacao de Z: 15.4s
-[item5] a2 numerico = 0.60792712 vs 6/pi^2 = 0.60792710 (rel dif 3.23e-08); a3 = 0.04932169 (1.4s)
-  T=   5000: I1 emp/HL =   7.4332/  7.4446 (razao 0.9985) | I2 emp/Ingham(log^4 T) =    370.42/   331.60 (razao 1.1171; com log^4(T/2pi): 2.8320) | I3 emp/KS-lider =     33965.0/     1921.8 (razao 17.6733)
-  T=  10000: I1 emp/HL =   7.9303/  7.9293 (razao 1.0001) | I2 emp/Ingham(log^4 T) =    463.39/   413.43 (razao 1.1209; com log^4(T/2pi): 2.6769) | I3 emp/KS-lider =     52218.9/     3282.6 (razao 15.9079)
-  T=  20000: I1 emp/HL =   8.4753/  8.4759 (razao 0.9999) | I2 emp/Ingham(log^4 T) =    586.06/   522.69 (razao 1.1212; com log^4(T/2pi): 2.5260) | I3 emp/KS-lider =     82609.9/     5759.0 (razao 14.3446)
-  T=  30000: I1 emp/HL =   8.8196/  8.8189 (razao 1.0001) | I2 emp/Ingham(log^4 T) =    673.65/   600.97 (razao 1.1209; com log^4(T/2pi): 2.4451) | I3 emp/KS-lider =    107629.6/     8008.5 (razao 13.4395)
-[item5] total 16.9s; salvo item5_moments_result.json

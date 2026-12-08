@@ -1,5 +1,0 @@
-V1: 0/100 divergencias entre contadores
-V2: n=1000 E[ciclicos]=39.1 teoria=39.6 razao=0.986
-V2: n=4000 E[ciclicos]=80.3 teoria=79.3 razao=1.013
-V2: n=16000 E[ciclicos]=160.4 teoria=158.5 razao=1.012
-V3: c=0 -> phi=1 em 20/20: True

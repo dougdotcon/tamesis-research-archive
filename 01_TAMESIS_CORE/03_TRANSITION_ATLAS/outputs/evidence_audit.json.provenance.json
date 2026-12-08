@@ -1,9 +1,0 @@
-{
-  "artifact": "outputs/evidence_audit.json",
-  "artifact_sha256": "196ef8dd9c75558860328327e1f9eaedaca9869d010fd57733187d18a08a035c",
-  "atlas_version": "0.1",
-  "input_hashes": {},
-  "kind": "evidence_audit",
-  "tamesis_config_hash": "d3d9b22cdb62a335a9cfe14d4a066d7f4ea314881892453e7594b3fa7a546d0e",
-  "tamesis_protocol_id": "tamesis-mc-v1.0:d3d9b22cdb62a335a9cfe14d4a066d7f4ea314881892453e7594b3fa7a546d0e"
-}

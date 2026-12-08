@@ -1,2 +1,0 @@
-n=8 K=6  total permutations=40320  n^K=262144  total configs=10569646080
-num_workers=4  num_chunks=32  chunk_size~=1260

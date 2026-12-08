@@ -1,7 +1,0 @@
-bench k=0: 40 windows in 0.04s = 0.0009 s/window => full M=2000 ~ 2s
-bench k=1: 40 windows in 0.21s = 0.0053 s/window => full M=2000 ~ 11s
-bench k=2: 40 windows in 0.30s = 0.0076 s/window => full M=2000 ~ 15s
-bench k=3: 40 windows in 0.88s = 0.0220 s/window => full M=2000 ~ 44s
-bench k=4: 40 windows in 3.63s = 0.0908 s/window => full M=2000 ~ 182s
-bench k=5: 20 windows in 10.87s = 0.5436 s/window => full M=1600 ~ 870s
-bench k=6: 10 windows in 23.06s = 2.3060 s/window => full M=1000 ~ 2306s

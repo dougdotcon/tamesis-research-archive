@@ -1,6 +1,0 @@
-n=2500 K=1 trials=60000 seed=20260874200  [75.5s]
-P(both cyclic)            = 0.50172  se=0.00204  target=0.5     diff=+0.00172  z=+0.84
-P(same | both cyclic)     = 0.50204  se=0.00288  target=0.5     diff=+0.00204  z=+0.71   [Theorem J Corollary -- EXACT at every finite n, this is a harness check]
-P(same AND both cyclic)   = 0.25188  se=0.00177  target=0.25    diff=+0.00188  z=+1.06   [the NEW transferred prediction]
-
-Saved k1_transfer_same_cycle_mc_results.json

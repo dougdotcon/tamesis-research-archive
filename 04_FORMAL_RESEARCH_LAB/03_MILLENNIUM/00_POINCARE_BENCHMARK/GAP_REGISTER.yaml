@@ -1,9 +1,0 @@
-gaps:
-  - gap_id: POINCARE-DOC-001
-    description: "Documentação comparativa ainda não escrita."
-    status: CLOSED_BY_SCOPE_DOCUMENT
-    evidence: "POINCARE_VERIFICATION_BENCHMARK.md"
-  - gap_id: POINCARE-BIB-001
-    description: "Fontes primárias e exposições históricas ainda não foram auditadas para este benchmark."
-    status: OPEN
-    marker: BIBLIOGRAPHY_NOT_AUDITED

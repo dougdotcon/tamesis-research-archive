@@ -1,4 +1,0 @@
-[hydro/primary] n_pre_raw=334289 n_post_raw=313063
-[hydro/primary] DONE in 1741.0s -> /home/user/TamesisTheoryCompleteResearchArchive/05_DISCOVERY_LAB/02_TESTS/TRI_RG/visibility_graph/analysis/result_hydro_primary.json
-[hydro/primary] d_B_pre=None d_B_post=None p_d_B=None status_pre=insufficient_scales status_post=insufficient_scales
-[hydro/primary] C_pre=0.8168909522084763 C_post=0.8187725192300815 delta_C=0.001881567021605246 p_C=0.995

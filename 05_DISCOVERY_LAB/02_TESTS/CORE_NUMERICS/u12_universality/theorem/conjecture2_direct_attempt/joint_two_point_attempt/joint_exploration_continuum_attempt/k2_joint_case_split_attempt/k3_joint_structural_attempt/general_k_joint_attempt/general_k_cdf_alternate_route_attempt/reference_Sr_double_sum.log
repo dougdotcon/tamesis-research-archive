@@ -1,9 +1,0 @@
-Reference S_r double-sum, verification (a): vs. fresh brute force
-======================================================================
-All (n,K,k) cells matched brute force: True
-
-Verification (b): vs. already-PROVED closed forms D1/D2/D3
-======================================================================
-All D1/D2/D3 cells matched (n=3..8, all valid k): True
-
-REFERENCE ENGINE STATUS: brute-force check = True, D1/D2/D3 check = True

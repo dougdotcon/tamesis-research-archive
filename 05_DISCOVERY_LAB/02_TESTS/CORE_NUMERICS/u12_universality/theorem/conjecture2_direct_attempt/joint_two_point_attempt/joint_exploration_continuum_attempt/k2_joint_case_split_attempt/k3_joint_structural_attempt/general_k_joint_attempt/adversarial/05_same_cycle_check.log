@@ -1,7 +1,0 @@
-K=1 n=3 configs=18 P(same|both cyclic)=1/2 P_nn=5/9 -> OK 1/2
-K=1 n=5 configs=600 P(same|both cyclic)=1/2 P_nn=8/15 -> OK 1/2
-K=2 n=4 configs=384 P(same|both cyclic)=1/2 P_nn=19/48 -> OK 1/2
-K=2 n=5 configs=3000 P(same|both cyclic)=1/2 P_nn=287/750 -> OK 1/2
-K=3 n=5 configs=15000 P(same|both cyclic)=1/2 P_nn=389/1250 -> OK 1/2
-K=3 n=6 configs=155520 P(same|both cyclic)=1/2 P_nn=3/10 -> OK 1/2
-K=4 n=6 configs=933120 P(same|both cyclic)=1/2 P_nn=209/810 -> OK 1/2

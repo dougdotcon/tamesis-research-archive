@@ -1,2 +1,0 @@
-n=6 K=2  D(n,K) exact=23/240  decimal=0.0958  ATTEMPT.md table=0.0958  MATCH
-n=4 K=3  D(n,K) exact=303/4096  decimal=0.0740  ATTEMPT.md table=0.0740  MATCH
