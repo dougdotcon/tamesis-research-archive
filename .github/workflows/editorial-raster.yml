@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [editorial/visual-assets]
-    paths: ['.github/workflows/editorial-raster.yml','editorial/assets/post-04/raster-sources.json','editorial/fetch_raster.py']
+    paths: ['.github/workflows/editorial-raster.yml','editorial/assets/post-05/raster-sources.json','editorial/fetch_raster.py']
 permissions:
   contents: read
 jobs:
@@ -16,10 +16,10 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install Pillow
-      - run: python editorial/fetch_raster.py --manifest editorial/assets/post-04/raster-sources.json --out editorial/raster-cache/post-04
+      - run: python editorial/fetch_raster.py --manifest editorial/assets/post-05/raster-sources.json --out editorial/raster-cache/post-05
       - uses: actions/upload-artifact@v4
         with:
-          name: post-04-raster
-          path: editorial/raster-cache/post-04/
+          name: post-05-raster
+          path: editorial/raster-cache/post-05/
           retention-days: 1
           if-no-files-found: error
