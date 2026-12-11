@@ -3,23 +3,27 @@ on:
   workflow_dispatch:
   push:
     branches: [editorial/visual-assets]
-    paths: ['.github/workflows/editorial-raster.yml','editorial/assets/post-08/raster-sources.json','editorial/fetch_raster.py']
+    paths: ['.github/workflows/editorial-raster.yml','editorial/assets/post-09/**','editorial/fetch_raster.py']
 permissions:
   contents: read
 jobs:
-  fetch:
+  fetch-render:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install Pillow
-      - run: python editorial/fetch_raster.py --manifest editorial/assets/post-08/raster-sources.json --out editorial/raster-cache/post-08
+      - run: python -m pip install Pillow matplotlib
+      - run: sudo apt-get update -qq && sudo apt-get install -y fonts-inter
+      - run: python editorial/fetch_raster.py --manifest editorial/assets/post-09/raster-sources.json --out editorial/raster-cache/post-09
+      - run: python editorial/assets/post-09/render.py
       - uses: actions/upload-artifact@v4
         with:
-          name: post-08-raster
-          path: editorial/raster-cache/post-08/
-          retention-days: 1
+          name: holonauta-post-09
+          path: |
+            editorial/output/post-09/holonauta_post_09.zip
+            editorial/output/post-09/preview.jpg
+          retention-days: 7
           if-no-files-found: error
