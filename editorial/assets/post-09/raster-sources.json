@@ -1,0 +1,23 @@
+[
+  {
+    "name": "server",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/CSIRO_ScienceImage_2042_A_row_of_computer_servers_in_a_server_rack.jpg",
+    "credit": "CSIRO",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2042_A_row_of_computer_servers_in_a_server_rack.jpg"
+  },
+  {
+    "name": "workstation",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/GPU_workstation_lid_off.webp",
+    "credit": "Wikideas1",
+    "license": "CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:GPU_workstation_lid_off.webp"
+  },
+  {
+    "name": "datacenter",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Datacenter_Server_Racks_%2822370909788%29.jpg",
+    "credit": "Carl Lender",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg"
+  }
+]
